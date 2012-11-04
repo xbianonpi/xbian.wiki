@@ -1,1 +1,1 @@
-Welcome to the xbian wiki!
+Welcome to the XBian wiki! We are still working on the wiki.
