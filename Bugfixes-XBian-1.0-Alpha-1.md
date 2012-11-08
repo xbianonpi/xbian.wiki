@@ -3,7 +3,7 @@
 #Issue #8 + #36 (Logitech) keyboard not working
 In general this fixes the problem for most people:
 ```
-sudo usermod -a -G input xbian && sudo sed -i '$d' /etc/rc.local && sudo echo -e "chmod 0644 /dev/tty0\nexit 0" >> /etc/rc.local
+sudo usermod -a -G input xbian && sudo sed -i '$d' /etc/rc.local && sudo echo -e "chmod 0666 /dev/tty0\nexit 0" >> /etc/rc.local
 reboot
 ```
 Users with the logitech K400 keyboard need an additional fix. People say it's due to the 3.2.27 kernel and should be fixed in 3.6.x (unconfirmed).
