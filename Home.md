@@ -1,1 +1,4 @@
-Welcome to the XBian wiki! We are still working on the wiki.
+Welcome to the XBian wiki!
+
+Topics:
+* [SSH Login](https://github.com/Koenkk/xbian/wiki/SSH-Login)
