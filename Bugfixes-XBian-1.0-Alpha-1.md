@@ -1,6 +1,6 @@
 #Bugfixes for XBian 1.0 Alpha 1
 ======================================================
-#Issue #8 + #36 (Logitech) keyboard not working
+#Issue #8 Remotes + #36 (Logitech) keyboard not working
 In general this fixes the problem for most people:
 ```
 sudo usermod -a -G input xbian && sudo sed -i '$d' /etc/rc.local
