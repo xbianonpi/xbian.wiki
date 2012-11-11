@@ -5,3 +5,6 @@ Welcome to the XBian wiki!
 
 **Information**
 * [SSH Login](https://github.com/Koenkk/xbian/wiki/SSH-Login)
+
+**Changelogs**
+* [XBian 1.0 Alpha 1 - 05-11-2012](https://github.com/Koenkk/xbian/wiki/ChangelogXBian1.0Alpha1)
