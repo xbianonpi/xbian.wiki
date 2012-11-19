@@ -1,8 +1,10 @@
 Hello all,
 
-We were experiencing a lot of DDOS'ing the latest time. The attacks were performed by an unknown group of people. This caused our site to be offline and that's why we are hosting/redirecting the site to here for the moment being. 
+We were experiencing a lot of DDOS'ing for the past few days. The attacks were performed by an unknown group of people. This has made our main server go offline and that's why we are hosting/redirecting to our git for the time being. 
 
- The XBian team
+However, don't worry, we're still going strong developing XBian.
+
+-- The XBian team
 
 
 ### XBian 1.0 Alpha 2 image download links
