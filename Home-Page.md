@@ -2,7 +2,7 @@ Hello all,
 
 We were experiencing a lot of DDOS'ing the latest time. The attacks were performed by an unknown group of people. This caused our site to be offline and that's why we are hosting/redirecting the site to here for the moment being. 
 
-- The XBian team
+ The XBian team
 
 
 ### XBian 1.0 Alpha 2 image download links
