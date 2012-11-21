@@ -23,7 +23,7 @@ lot more stable in Alpha 3.
 - New XBian apt repository 
 - Added LIRC srm7500libusb support
 - Added ASS subtitle support (issue #91)
-- After hours of testing, the network settings all work now.
+- After hours of testing, the network settings all work now
 - The memory split has been improved (issue #84)
 
 ##xbian-config additions
