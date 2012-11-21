@@ -9,6 +9,7 @@ contains some new features and improvements.
 ##Bugfixes
 ==================================
 - XBian-config: No reboot after network change (issue #63)
+- XBian-config: Static network configuration does not work (issue #93)
 - Fixed an issue where XBMC couldn't access the USB attached drive (issue #70)
 - Fixed black terminal when exiting XBMC (issue #72)
 
@@ -21,9 +22,8 @@ contains some new features and improvements.
 
 ##XBian-config additions
 ==================================
-- Support setup for wireless WEP networks without passphrase (issue #56)
 - Removed dependency of LUA (issue #57)
-- Improved setup for WEP security based networks (issue #58)
+- Improved setup for WEP security based networks (issue #58, #56)
 
 ##Special thanks to
 ==============================
