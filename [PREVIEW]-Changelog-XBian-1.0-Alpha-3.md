@@ -26,7 +26,7 @@ lot more stable in Alpha 3.
 - After hours of testing, the network settings all work now
 - The memory split has been improved (issue #84)
 
-##xbian-config additions
+##XBian-config additions
 ==================================
 - Removed dependency of LUA (issue #57, #34)
 - Fixed network settings (issue #93, #58)
