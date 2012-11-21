@@ -9,9 +9,9 @@ contains some new features and improvements.
 ##Bugfixes
 ==================================
 - XBian-config: No reboot after network change (issue #63)
-- XBian-config: Static network configuration does not work (issue #93)
 - Fixed an issue where XBMC couldn't access the USB attached drive (issue #70)
 - Fixed black terminal when exiting XBMC (issue #72)
+- XBian-config: Static network configuration does not work (issue #93)
 
 ##Improvements
 ==================================
