@@ -1,0 +1,30 @@
+#XBian 1.0 Alpha 3 Changelog
+==================================
+XBian 1.0 Alpha 3 mostly contains bugfixes that were
+apparent in Alpha 1. Besides these bugfixes it also
+contains some new features and improvements.
+
+**issue #73 needs to the list**
+
+##Bugfixes
+==================================
+- XBian-config: No reboot after network change (issue #63)
+- Fixed an issue where XBMC couldn't access the USB attached drive (issue #70)
+- Fixed black terminal when exiting XBMC (issue #72)
+
+##Improvements
+==================================
+- Start XBian-config when closing XBMC (issue #38)
+- XBMC Frodo Beta 1, this solves a lot of XBMC bugs and increases performance (issue #75)
+- Advancedsettings.xml is now XBMC Frodo proof (issue #88)
+- Added the MythTV PVR add-on (issue #92)
+
+##XBian-config additions
+==================================
+- Support setup for wireless WEP networks without passphrase (issue #56)
+- Removed dependency of LUA (issue #57)
+- Improved setup for WEP security based networks (issue #58)
+
+##Special thanks to
+==============================
+to-do
