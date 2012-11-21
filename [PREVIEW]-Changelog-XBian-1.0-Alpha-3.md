@@ -4,7 +4,7 @@ XBian 1.0 Alpha 3 mostly contains bugfixes that were
 apparent in Alpha 1. Besides these bugfixes it also
 contains some new features and improvements.
 
-**issue #73 needs to the list**
+**issue #73 needs be added to this list**
 
 ##Bugfixes
 ==================================
