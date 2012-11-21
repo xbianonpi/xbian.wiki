@@ -31,7 +31,7 @@ lot more stable in Alpha 3.
 - Removed dependency of LUA (issue #57, #34)
 - Fixed network settings (issue #93, #58)
 - New section for managing installed services (issue #73)
-- Fixed button labels for Root enabled SSH
+- Fixed button labels for Root enabled SSH (issue #61)
 - Add/remove packages + updates through apt repository (issue #66, #62) 
 
 ##Special thanks to
