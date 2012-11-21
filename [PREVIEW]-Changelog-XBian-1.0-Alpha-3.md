@@ -9,30 +9,30 @@ lot more stable in Alpha 3.
 
 ##Bugfixes
 ==================================
-- xbian-config: No reboot after network change (issue #63)
-- Fixed an issue where XBMC couldn't access the USB attached drive (issue #70)
-- Fixed black terminal when exiting XBMC (issue #72)
-- xbian-config: Static network configuration does not work (issue #93)
+- Issue #63: [xbian-config] No reboot after network change
+- Issue #70: XBMC couldn't access the USB attached drive
+- Issue #72: Black terminal when exiting XBMC
+- Issue #93: [xbian-config] Static network configuration doesn't work
 
 ##Improvements
 ==================================
-- Start xbian-config when closing XBMC (issue #38)
-- XBMC Frodo Beta 1, this solves a lot of XBMC bugs and increases performance (issue #74, #75)
-- Advancedsettings.xml is now XBMC Frodo proof (issue #88)
-- Added the MythTV PVR add-on (issue #92)
-- New XBian apt repository 
-- Added LIRC srm7500libusb support
-- Added ASS subtitle support (issue #91)
-- After hours of testing, the network settings all work now
-- The memory split has been improved (issue #84)
+- Issue #38: Start xbian-config when exiting XBMC
+- Issue #74 and #75: Upgraded to XBMC v12 - Frodo Beta 1
+- Issue #88: Advancedsettings.xml is now XBMC v12 - Frodo proof
+- Issue #92: MythTV PVR add-on
+- Issue #66: XBian apt repository 
+- Issue #76: LIRC srm7500libusb support
+- Issue #91: ASS subtitle support
+- Issue #93 and #58: [xbian-config] Network settings fully functional
+- Issue #84: Improved memory split
 
 ##XBian-config additions
 ==================================
-- Removed dependency of LUA (issue #57, #34)
-- Fixed network settings (issue #93, #58)
-- New section for managing installed services (issue #73)
-- Fixed button labels for Root enabled SSH (issue #61)
-- Add/remove packages + updates through apt repository (issue #66, #62) 
+- Issue #57 and #34: Removed dependency of LUA
+- Issue #93 and #58: Fixed network settings
+- Issue #73: New section for managing installed services
+- Issue #61: Fixed button labels for Root enabled SSH ()
+- Issue #66 and #62: Add/remove packages + updates through apt repository 
 
 ##Special thanks to
 ==============================
