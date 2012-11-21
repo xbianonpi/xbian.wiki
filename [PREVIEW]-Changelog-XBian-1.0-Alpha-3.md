@@ -4,7 +4,6 @@ XBian 1.0 Alpha 3 mostly contains bugfixes that were
 apparent in Alpha 1. Besides these bugfixes it also
 contains some new features and improvements.
 
-**issue #73 needs be added to this list**
 
 ##Bugfixes
 ==================================
@@ -24,6 +23,7 @@ contains some new features and improvements.
 ==================================
 - Removed dependency of LUA (issue #57)
 - Improved setup for WEP security based networks (issue #58, #56)
+- New section for managing installed services (issue #73)
 
 ##Special thanks to
 ==============================
