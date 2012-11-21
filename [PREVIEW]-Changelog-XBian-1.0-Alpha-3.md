@@ -1,10 +1,9 @@
 #XBian 1.0 Alpha 3 Changelog
 ==================================
-XBian 1.0 Alpha 3 contains some new important and
-long waited for features. We've set-up a custom
-apt repository for installing updates and packages.
-Updating XBian is now as easy as updating debian
-packages. Just run apt-get upgrade. We've also added
+XBian 1.0 Alpha 3 contains some new important features. 
+We've set-up a custom apt repository for installing updates 
+and packages. Updating XBian is now as easy as updating 
+debian packages. Just run apt-get upgrade. We've also added
 the first beta of XBMC v12 - Frodo. So, XBMC will be a
 lot more stable in Alpha 3. 
 
