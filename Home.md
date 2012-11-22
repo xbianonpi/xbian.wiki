@@ -15,3 +15,7 @@
 * [XBian 1.0 Alpha 1 - 05-11-2012](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-1)
 
 <hr>
+**XBian development**
+*[Compiling XBMC & XBMC dependencies](https://github.com/Koenkk/xbian/wiki/Compiling-XBMC-&-XBMC-dependencies)
+
+<hr>
