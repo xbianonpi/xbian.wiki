@@ -17,5 +17,6 @@
 <hr>
 **Development**
 * [Compiling XBMC & XBMC dependencies](https://github.com/Koenkk/xbian/wiki/Compiling-XBMC-&-XBMC-dependencies)
+* [Compiling the kernel](https://github.com/Koenkk/xbian/wiki/Compiling-the-kernel)
 
 <hr>
