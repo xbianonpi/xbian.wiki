@@ -3,12 +3,12 @@ Welcome to the XBian wiki!
 **Bugfixes**
 * [XBian 1.0 Alpha 2](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-2)
 * [XBian 1.0 Alpha 1](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-1)
-<hr>
 
+<hr>
 **Information**
 * [SSH Login](https://github.com/Koenkk/xbian/wiki/SSH-Login)
-<hr>
 
+<hr>
 **Changelogs**
 * [XBian 1.0 Alpha 2 - 11-11-2012](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-2)
 * [XBian 1.0 Alpha 1 - 05-11-2012](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-1)
