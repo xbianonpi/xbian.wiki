@@ -1,13 +1,17 @@
  Welcome to the official XBian wiki! If you want to contact us directly feel free to contact us on twitter ([@xbianonpi](https://twitter.com/XBianOnPi) or [@koenkk](https://twitter.com/koenkk)), [Facebook](https://www.facebook.com/XBianOnPi?ref=hl) or [IRC](http://webchat.freenode.net/?channels=xbian).
 
 <hr>
-**Bugfixes**
-* [XBian 1.0 Alpha 2](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-2)
-* [XBian 1.0 Alpha 1](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-1)
+**Installation**
+* Under construction
 
 <hr>
 **Information**
 * [SSH Login](https://github.com/Koenkk/xbian/wiki/SSH-Login)
+
+<hr>
+**Bugfixes**
+* [XBian 1.0 Alpha 2](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-2)
+* [XBian 1.0 Alpha 1](https://github.com/Koenkk/xbian/wiki/Bugfixes-XBian-1.0-Alpha-1)
 
 <hr>
 **Changelogs**
