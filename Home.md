@@ -1,4 +1,4 @@
- Welcome to the official XBian wiki! If you want to contact us directly feel free to contact us on twitter ([@xbianonpi](https://twitter.com/XBianOnPi) or [@koenkk](https://twitter.com/koenkk)) or [Facebook](https://www.facebook.com/XBianOnPi?ref=hl)
+ Welcome to the official XBian wiki! If you want to contact us directly feel free to contact us on twitter ([@xbianonpi](https://twitter.com/XBianOnPi) or [@koenkk](https://twitter.com/koenkk)), [Facebook](https://www.facebook.com/XBianOnPi?ref=hl) or [IRC](http://webchat.freenode.net/?channels=xbian).
 
 <hr>
 **Bugfixes**
