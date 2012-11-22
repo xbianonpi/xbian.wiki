@@ -1,4 +1,4 @@
-## Welcome to the official XBian wiki!
+ Welcome to the official XBian wiki!
 
 <hr>
 **Bugfixes**
