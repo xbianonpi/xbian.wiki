@@ -10,8 +10,8 @@
 
 <hr>
 **Changelogs**
-* [XBian 1.0 Alpha 2 - 11-11-2012](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-2)
-* [XBian 1.0 Alpha 1 - 05-11-2012](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-1)
+* [XBian 1.0 Alpha 2 (11-11-2012)](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-2)
+* [XBian 1.0 Alpha 1 (05-11-2012)](https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-1)
 
 <hr>
 **Bugfixes**
