@@ -1,0 +1,1 @@
+Instructions on how to compile the kernel can be found [here](https://github.com/Koenkk/xbian/blob/master/Docs/CompileKernel.sh). We can NOT guarantee that these instructions will work with the current [git](https://github.com/raspberrypi/linux).
