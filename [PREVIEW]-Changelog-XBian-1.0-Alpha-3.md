@@ -25,6 +25,7 @@ lot more stable in Alpha 3.
 - Issue #91: ASS subtitle support
 - Issue #93 and #58: [xbian-config] Network settings fully functional
 - Issue #84: Improved memory split
+- Issue #98: Libcec 2.0.4: [Changelog here](https://github.com/Pulse-Eight/libcec/blob/master/ChangeLog)
 
 ##XBian-config additions
 ==================================
