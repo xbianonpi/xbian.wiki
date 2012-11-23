@@ -46,9 +46,9 @@ You can test your configuration by running
 
 ... in the command line. If it's successful, you'll end up with a new folder in /var/spool/apt-mirror/mirror/ thats called apt.xbian.org , in there is the now the full XBian apt repo.
 
-Also make sure you copy the key from the apt source and put it in the root op you're new repo.
+Also make sure you copy the key from the apt source and put it in the www root
 
-    wget -P /var/spool/apt-mirror/mirror/ http://apt.xbian.org/xbian.gpg.key
+    wget -P /var/www/ http://apt.xbian.org/xbian.gpg.key
 
 ### apache2
 
