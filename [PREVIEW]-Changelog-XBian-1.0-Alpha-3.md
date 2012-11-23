@@ -38,4 +38,4 @@ lot more stable in Alpha 3.
 
 ##Special thanks to
 ==============================
-Firesphere
+Firesphere & BartOtten
