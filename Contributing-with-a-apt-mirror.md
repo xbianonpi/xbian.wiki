@@ -1,4 +1,3 @@
-
 Text on why it's good to contribute a mirror goes here
 
 
@@ -35,7 +34,7 @@ cron is installed by default on most systems, so we'll not cover it here.
 
 ### apt-mirror
 
-apt-mirror configuration file is available at /etc/apt/mirror.list , and do only need to contain the following 3 lines
+The apt-mirror configuration file is available at /etc/apt/mirror.list , and do only need to contain the following 3 lines
 
     set nthreads     20
     set _tilde 0
