@@ -1,6 +1,5 @@
 
 
-
 Text on why it's good to contribute a mirror goes here
 
 
@@ -18,7 +17,7 @@ Apt-mirror is most probably available by default in Debian, Ubuntu and other dis
 
 ### Apache 2
 
-If you are on a Debian/Ubuntu based system, apache is installed by entering the following at the command prompt
+If you are on a Debian/Ubuntu based system, apache is installed by entering the following at the command line
 
     apt-get install apache2
 
