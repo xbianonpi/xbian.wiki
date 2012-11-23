@@ -1,5 +1,4 @@
 
-
 Text on why it's good to contribute a mirror goes here
 
 
@@ -10,7 +9,7 @@ To get a fresh apt mirror up and running, you have to install two things - a web
 
 ### apt-mirror
 
-Apt-mirror is most probably available by default in Debian, Ubuntu and other distributions. If your server is running another distro you'll most probably have to install it manually from http://apt-mirror.sourceforge.net/
+Apt-mirror is available by default in Debian, Ubuntu and other distributions. If your server is running another distro you'll most probably have to install it manually from http://apt-mirror.sourceforge.net/
 
     apt-get install apt-mirror
 
