@@ -48,7 +48,7 @@ You can test your configuration by running
 
 Also make sure you copy the key from the apt source and put it in the root op you're new repo.
 
-http://apt.xbian.org/xbian.gpg.key
+    wget http://apt.xbian.org/xbian.gpg.key -C /var/spool/apt-mirror/mirror/
 
 ### apache2
 
