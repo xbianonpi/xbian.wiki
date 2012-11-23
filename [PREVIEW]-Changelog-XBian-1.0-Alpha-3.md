@@ -13,6 +13,7 @@ lot more stable in Alpha 3.
 - Issue #70: XBMC couldn't access the USB attached drive
 - Issue #72: Black terminal when exiting XBMC
 - Issue #93: [xbian-config] Static network configuration doesn't work
+- Issue #101: [xbian-config] Incorrect flag names in videoflags module
 
 ##Improvements
 ==================================
