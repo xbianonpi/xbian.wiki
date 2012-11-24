@@ -38,7 +38,7 @@ The apt-mirror configuration file is available at /etc/apt/mirror.list , and do 
 
     set nthreads     20
     set _tilde 0
-    deb-armhf http://apt.xbian.org wheezy main
+    deb http://apt.xbian.org wheezy main
 
 You can test your configuration by running
 
