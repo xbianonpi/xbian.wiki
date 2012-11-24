@@ -2,7 +2,8 @@
 
 <hr>
 **Installation**
-* Under construction
+* [(Mac) OS X](https://github.com/Koenkk/xbian/wiki/XBian-installation-on-OS-X)
+* To-do : Windows & Linux
 
 <hr>
 **Information**
