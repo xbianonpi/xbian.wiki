@@ -2,6 +2,7 @@ _Note: We are NOT responsible for any data loss so follow this guide carefully_
 
 1. Download the latest XBian version and place the .img file of the downloaded archive on your desktop. Rename the .img to "xbian.img".
 
+
 2. Open terminal; Spotlight -> Terminal.
 ![Spotlight -> Terminal ](http://i.imgur.com/ye1vD.png?1)
 
