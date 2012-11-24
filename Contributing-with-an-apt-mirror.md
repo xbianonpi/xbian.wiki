@@ -12,6 +12,9 @@ Apt-mirror is available by default in Debian, Ubuntu and other distributions. If
 
     apt-get install apt-mirror
 
+Fix apt-mirror so it works with armhf repositories:
+
+    sed -i 's/alpha\|amd64\|armel\|arm\|armhf\|hppa/alpha\|amd64\|armel\|armhf\|arm\|hppa/g' /usr/bin/apt-mirror
 
 ### Apache 2
 
