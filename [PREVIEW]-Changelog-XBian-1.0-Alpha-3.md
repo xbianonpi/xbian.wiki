@@ -29,6 +29,7 @@ you can just update the packages in between official releases.
 - Issue #72: Black terminal when exiting XBMC
 - Issue #93: [xbian-config] Static network configuration doesn't work
 - Issue #101: [xbian-config] Incorrect flag names in videoflags module
+- Issue #106: Library update hangs the raspberry pi halfway over SMB share (fixed by issue #74)
 
 ##Improvements
 ==================================
