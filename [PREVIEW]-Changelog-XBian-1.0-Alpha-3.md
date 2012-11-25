@@ -43,6 +43,7 @@ you can just update the packages in between official releases.
 - Issue #93 and #58: [xbian-config] Network settings fully functional
 - Issue #84: Improved memory split
 - Issue #98: Libcec 2.0.4: [Changelog here](https://github.com/Pulse-Eight/libcec/blob/master/ChangeLog)
+- Issue #96: Kernel 3.6.7
 
 ##XBian-config additions
 ==================================
