@@ -14,11 +14,13 @@ Because we first need to setup the apt repo’s we have to run a bash script fir
 To update from XBian 1.0 Alpha 2 to XBian 1.0 Alpha follow this steps.
 1. SSH into XBian (user: xbian    pass:raspberry)
 1. Execute these commands:
+```
 	sudo su
 	wget http://jb.xenserver.sk/xbian/update.sh
 	perl -p -i -e "s/\r\n/\n/g" update.sh
 	chmod +x update.sh
 	./update.sh
+```
 1. Now wait  a few minutes, after a reboot XBian 1.0 Alpha 3 is installed on your pi! 
 
 The full XBian 1.0 Alpha 3 changelog is available here: https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-3
