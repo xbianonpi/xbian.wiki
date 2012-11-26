@@ -12,8 +12,8 @@ As some of you already know, XBMC 12b1 - Frodo is released. We have included thi
 Because we first need to setup the apt repo’s we have to run a bash script first. This however, will be the last time we are going to use these kinds of bash scripts (you all knew from our previous XBian versions) to update. Updating in subsequent releases will be handled by xbian-config and apt.
 
 To update from XBian 1.0 Alpha 2 to XBian 1.0 Alpha follow this steps.
-1. SSH into XBian (user: xbian    pass:raspberry)
-1. Execute these commands:
+  1. SSH into XBian (user: xbian    pass:raspberry)
+  2. Execute these commands:
 ```
 	sudo su
 	wget http://jb.xenserver.sk/xbian/update.sh
@@ -21,7 +21,7 @@ To update from XBian 1.0 Alpha 2 to XBian 1.0 Alpha follow this steps.
 	chmod +x update.sh
 	./update.sh
 ```
-1. Now wait  a few minutes, after a reboot XBian 1.0 Alpha 3 is installed on your pi! 
+  3. Now wait  a few minutes, after a reboot XBian 1.0 Alpha 3 is installed on your pi! 
 
 The full XBian 1.0 Alpha 3 changelog is available here: https://github.com/Koenkk/xbian/wiki/Changelog-XBian-1.0-Alpha-3
 
