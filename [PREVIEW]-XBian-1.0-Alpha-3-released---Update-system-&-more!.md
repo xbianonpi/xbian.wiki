@@ -2,10 +2,10 @@ Hi all,
 
 We are proud to announce XBian 1.0 Alpha 3. This release contains some minor bug fixes but a major improvement: APT based packaging and update system. 
 
-## XBian apt repository
+### XBian apt repository
 We've set up our own apt repository. This enables us to update the system with apt-get upgrade. However, a cool new feature is that you don't have to wait until a new update is released to update individual XBian packages. We shall release new versions of the kernel, XBMC, Lirc and xbian-config seperately from the XBian updates. When you install the final update, XBian will know what version of a certain program you're running so you don't have to reinstall it again. The final update will then only contain some minor patches to core system files. However, it could happen that we have to hold some packages back because of some work in progress from our side. But most of the time you can just update the packages in between official releases. This simply means updating XBian / XBian related packages is as easy as running : sudo apt-get upgrade.
 
-## XBMC 12b1 - Frodo 
+### XBMC 12b1 - Frodo 
 As some of you already know, XBMC 12b1 - Frodo is released. We have included this version of XBMC in this version of XBian. This will fix some XBMC related bugs. The full changelog of XBMC 12b1 - Frodo is available here: http://xbmc.org/natethomas/2012/11/15/xbmc-12-0-frodo-beta-1/
 
 ## How to update from XBian 1.0 Alpha 2 to XBian 1.0 Alpha 3
