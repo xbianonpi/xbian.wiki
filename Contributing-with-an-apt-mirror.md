@@ -72,14 +72,14 @@ To run mirroring each full hour you would use this
     #
     # Regular cron jobs for the apt-mirror package
     #
-    0 * * * *      apt-mirror      /usr/bin/apt-mirror > /var/spool/apt-mirror/var/cron.log
+    0 * * * *      /usr/bin/apt-mirror > /var/spool/apt-mirror/var/cron.log
 
 And this will make apt-mirror run every day at 03:00
 
     #
     # Regular cron jobs for the apt-mirror package
     #
-    0 3 * * *      apt-mirror      /usr/bin/apt-mirror > /var/spool/apt-mirror/var/cron.log
+    0 3 * * *      /usr/bin/apt-mirror > /var/spool/apt-mirror/var/cron.log
 
 When done, restart the cron service using a method appropriate for your system
 
