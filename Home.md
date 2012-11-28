@@ -8,6 +8,7 @@
 <hr>
 **Information**
 * [SSH Login](https://github.com/xbianonpi/xbian/wiki/SSH-Login)
+* [FAQ](https://github.com/xbianonpi/xbian/wiki/FAQ)
 
 <hr>
 **Changelogs**
