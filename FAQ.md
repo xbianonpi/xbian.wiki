@@ -1,4 +1,4 @@
-**Q:  I have an Android device and I want to use it as a remote for XBMC, what app should I use?** 
+**Q:  I have an Android device and I want to use it as a remote for XBMC, what app should I use?**                 
 _A:_ The official Android remote is currently broken, use [YATSE XBMC Remote](https://play.google.com/store/apps/details?id=org.leetzone.android.yatsewidgetfree&referrer=utm_source%3Dappbrain%26utm_medium%3Dappbrain_web%26utm_campaign%3Dappbrain_web) instead.
 
 
