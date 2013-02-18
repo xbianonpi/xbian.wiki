@@ -89,11 +89,8 @@
 	mkdir /opt
    	cd /opt/
 
-	# If you want to compile XBMC Frodo 12.0 Final
+	# IMPORTANT! If you want to compile XBMC 13 remove '-b Frodo' from the next line
    	git clone --depth 5 -b Frodo git://github.com/xbmc/xbmc.git
-
-	# If you want to compile the current XBMC Git 
-	git clone --depth 5 git://github.com/xbmc/xbmc.git
 	
 	# Make sure kernel environment are unset
 	unset TARGET_SUBARCH TARGET_CPU TARGET_FLOAT TARGET_FPU TARGET_FPU_FLAGS TARGET_EXTRA_FLAGS TARGET_COPT TARGET_LOPT TARGET_INCLUDES CFLAGS CXXFLAGS LDFLAGS
@@ -137,19 +134,12 @@
 	cd /opt/xbmc/
 
     	# Applying patches
-	# If you haven chosen for XBMC 12.0 Final at step 1 
-	wget https://raw.github.com/xbianonpi/xbian/xbian-alpha5/Patches/xbmc/patch-XBMC-12.sh
-	chmod +x patch-XBMC-12.sh
- 	sh patch-XBMC-12.sh
-	
-	# If you have chosen for the current XBMC Git 
-	wget https://raw.github.com/xbianonpi/xbian/xbian-alpha5/Patches/xbmc/patch-XBMC-Current.sh
-	chmod +x patch-XBMC-Current.sh
- 	sh patch-XBMC-Current.sh
+	wget https://raw.github.com/xbianonpi/xbian-patches/master/xbmc/patch-XBMC.sh
+	chmod +x patch-XBMC.sh
 
-	# Replacing the default splash screen
-	wget https://raw.github.com/xbianonpi/xbian/xbian-alpha5/usr/local/share/xbmc/media/Splash.png
-	mv Splash.png media/
+	# IMPORTANT! Change 12 to 13 if you want to compile XBMC 13
+ 	sh patch-XBMC.sh 12
+	
 
 	sed -i 's/USE_BUILDROOT=1/USE_BUILDROOT=0/' tools/rbp/setup-sdk.sh
     	sed -i 's/TOOLCHAIN=\/usr\/local\/bcm-gcc/TOOLCHAIN=\/usr/' tools/rbp/setup-sdk.sh
