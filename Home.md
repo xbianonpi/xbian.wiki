@@ -5,7 +5,6 @@
 * [XBian 1.0 Alpha 3 (26-11-2012)](https://github.com/xbianonpi/xbian/wiki/Changelog-XBian-1.0-Alpha-3)
 * [XBian 1.0 Alpha 2 (11-11-2012)](https://github.com/xbianonpi/xbian/wiki/Changelog-XBian-1.0-Alpha-2)
 * [XBian 1.0 Alpha 1 (05-11-2012)](https://github.com/xbianonpi/xbian/wiki/Changelog-XBian-1.0-Alpha-1)
-* [XBian deb packages](https://github.com/xbianonpi/xbian/wiki/XBian-deb-packages-changelog)
 
 <hr>
 **Compiling**
