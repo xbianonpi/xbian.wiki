@@ -1,4 +1,0 @@
-- K400 Remote nessecary kernel modules
-- How to use (S)FTP 
-- How to create a custom map your remote for XBMC
-- Wiki: XBian installation on windows & linux

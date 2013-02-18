@@ -1,2 +1,0 @@
-XBMC compiling scripts can be found https://github.com/xbianonpi/xbian/tree/xbian-alpha4/Docs[here]. 
-We can NOT guarantee the current XBMC can be compiled successfully with these instructions. This is due to the daily changes on the https://github.com/xbmc/xbmc[XBMC Git].
