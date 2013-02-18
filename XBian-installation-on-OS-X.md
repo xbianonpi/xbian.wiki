@@ -1,6 +1,6 @@
 _Note: We are NOT responsible for any data loss so follow this guide carefully_
 
-1. Download the latest XBian version and place the .img file of the downloaded archive on your desktop. Rename the .img to "xbian.img".
+1. [Download the latest XBian version](http://www.xbian.org/) and place the .img file of the downloaded archive on your desktop. Rename the .img to "xbian.img".
 
 1. Open terminal; Spotlight -> Terminal. ![Spotlight -> Terminal ](http://i.imgur.com/BsH1x.png)
 
@@ -26,5 +26,4 @@ sudo dd bs=1m if=~/Desktop/xbian.img of=/dev/rdiskY
 1. Now execute "sudo diskutil eject /dev/rdiskY" (replace the "Y" with your disk number from step 4) to safely unmount your SD-Card. 
 
 1. Done! :) Plug-in the SD Card into your Pi and power it on to enjoy XBian! :)
-
 

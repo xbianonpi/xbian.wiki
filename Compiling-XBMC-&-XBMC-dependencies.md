@@ -1,1 +1,0 @@
-Instructions on how to compile XBMC and the XBMC dependencies can be found [here](https://github.com/Koenkk/xbian/blob/master/Docs/CompileXBMC.sh). We can NOT guarantee the current XBMC can be compiled successfully with these instructions. This is due to the daily changes on the [XBMC Git](https://github.com/xbmc/xbmc).

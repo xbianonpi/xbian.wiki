@@ -1,7 +1,5 @@
 Text on why it's good to contribute a mirror goes here
 
-
-
 ## Installing the software
 
 To get a fresh apt mirror up and running, you have to install two things - a webserver and apt-mirror.
@@ -30,8 +28,6 @@ On RedHat based systems (Fedora/CentOS etc.) you use
 ### Cron
 
 cron is installed by default on most systems, so we'll not cover it here.
-
-
 
 ## Configuration
 
@@ -83,7 +79,6 @@ And this will make apt-mirror run every day at 03:00
 
 When done, restart the cron service using a method appropriate for your system
 
-
 ## And some symlinks
 
 When everything is up and running, you need to create symlinks from your www-root to the recently created mirror, if you havn't customized anything the following commands will get the job done. As root:
@@ -91,9 +86,22 @@ When everything is up and running, you need to create symlinks from your www-roo
     ln -s /var/spool/apt-mirror/mirror/apt.xbian.org/dists /var/www/
     ln -s /var/spool/apt-mirror/mirror/apt.xbian.org/pool /var/www/
 
-
 ## Manually updating
 
 Sometimes it's necessary to do a manual update of the mirror, thats as easy as entering the following at the command line (again as root)
 
     apt-mirror
+
+## Directory listing
+
+Make sure you have enabled directory listing in Apache2 so user can browse the different folders, and that only...
+
+    dists
+    pool
+    xbian.gpg.key
+
+...are listed.
+
+## Contact us
+
+If you done with the mirror, contact us with the specificaties @ development@xbian.org
