@@ -12,3 +12,4 @@
 * [Official XBian website](http://www.xbian.org)
 * [xbian-config-bash wiki](https://github.com/xbianonpi/xbian-config-bash/wiki)
 * [Changelogs] (http://xbian.org/category/news/releases/)
+<hr>
