@@ -40,7 +40,7 @@ v12 final.
 - Issue #10: XBMC Frodo stable
 - Issue #125: Splash screen on boot
 - Issue #159: Delay when setting audo / Mute doesn't work
-- Issue #181: Change <cachemembuffersize>
+- Issue #181: Change cachemembuffersize
 - Issue #193: Terratec Cinergy DVB-T Stick Dual Rev 2 recognized as Rev 1
 - Issue #195: Update Raspberry Pi firmware
 - Issue #212: External HDD Spin down after 5 minutes
