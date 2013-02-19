@@ -178,6 +178,8 @@ export LANGUAGE=C.UTF-8
 
 #Make locale settings permanent
 sed -i 's/export PATH/export PATH\nexport LANG=C.UTF-8\nexport LC_ALL=C.UTF-8\nexport LANGUAGE=C.UTF-8/g' /etc/profile
+#Allow UTF-8 output
+sed -i "s/export PATH/echo -ne '\\\e%G\\\e[?47h\\\e%G\\\e[?47l'\nexport PATH/g" /etc/profile 
 
 #Enable external HDD spindown (5 minutes)
 echo "/dev/sda {
