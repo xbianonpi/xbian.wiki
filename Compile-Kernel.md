@@ -2,8 +2,6 @@
 #!/bin/bash
 #
 #Copyright 2012 CurlyMo, Erwin Bovendeur <development@xbian.org>
-#Aron Robert Szabo <aron@reon.hu>
-#Frank Buss <fb@frank-buss.de>
 #
 #This file is part of XBian - XBMC on the Raspberry Pi.
 #
@@ -41,6 +39,20 @@ sudo wget https://raw.github.com/xbianonpi/xbian/master/Patches/kernel/xbian_dvb
 sudo wget https://raw.github.com/xbianonpi/xbian/master/Patches/kernel/xbian_lirc_kernel.patch
 sudo patch -p1 < xbian_dvb_usb_it913xv.patch
 sudo patch -p1 < xbian_lirc_kernel.patch
+
+sudo git clone git://aufs.git.sourceforge.net/gitroot/aufs/aufs3-standalone.git
+cd aufs3-standalone
+sudo git checkout origin/aufs3.6
+sudo cp *.patch ../
+sudo cp -R fs ../
+sudo cp -R Documentation/ ../
+sudo cp -R include/ ../
+sudo cd ..
+
+sudo patch -p1 < aufs3-kbuild.patch
+sudo patch -p1 < aufs3-base.patch
+sudo patch -p1 < aufs3-proc_map.patch
+sudo patch -p1 < aufs3-standalone.patch
 
 #Stop XBMC to increase compilation speed
 sudo kill -9 $(pgrep xbmc)
