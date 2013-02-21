@@ -191,6 +191,9 @@ echo "/dev/sdb {
     spindown_time = 60
 }" >> /etc/hdparm.conf
 
+#Enable auto fsck on boot
+sudo sed -i 's/#FSCKFIX=no/FSCKFIX=yes/g' /etc/default/rcS && grep "FSCKFIX=yes" /etc/default/rcS | wc -l
+
 #This will reboot your Pi automatically after a few seconds if it crashes for any reason
 sed -i 's/#max-load-1\t\t= 24/max-load-1\t\t= 75\t/' /etc/watchdog.conf
 sed -i 's/^#watchdog-device/watchdog-device/' /etc/watchdog.conf
