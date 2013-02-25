@@ -34,14 +34,15 @@ cd /usr/src
 sudo git clone --depth 5 git://lirc.git.sourceforge.net/gitroot/lirc/lirc
 cd lirc
 sudo ./autogen.sh
-sudo wget https://raw.github.com/Koenkk/xbian/master/Patches/lirc/02-lirc_xbian.patch
-sudo wget https://raw.github.com/Koenkk/xbian/master/Patches/lirc/03-lirc_xbian.patch
-sudo wget https://raw.github.com/Koenkk/xbian/master/Patches/lirc/04-lirc_xbian.patch
-sudo wget https://raw.github.com/Koenkk/xbian/master/Patches/lirc/05-lirc_xbian.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/lirc/02-lirc_xbian.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/lirc/03-lirc_xbian.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/lirc/04-lirc_xbian.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/lirc/05-lirc_xbian.patch
 sudo patch -p1 < 02-lirc_xbian.patch
 sudo patch -p1 < 03-lirc_xbian.patch
 sudo patch -p1 < 04-lirc_xbian.patch
-sudo ./configure --with-driver=all CROSS_COMPILE=/usr/bin/
+sudo patch -p1 < 05-lirc_xbian.patch
+sudo ./configure ./configure --with-moduledir=/lib/modules/3.6.11+/kernel/drivers/staging/media/lirc/ --with-kerneldir=/opt/linux --with-transmitter --with-igor --with-driver=all CROSS_COMPILE=/usr/bin/ ARCH=arm
 sudo make CROSS_COMPILE=/usr/bin/ LC_CTYPE=en_US.UTF-8
 sudo make install CROSS_COMPILE=/usr/bin/ LC_CTYPE=en_US.UTF-8
 ```
