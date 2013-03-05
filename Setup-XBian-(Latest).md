@@ -223,6 +223,7 @@ echo 'APT::Update::Post-Invoke-Success {"touch /var/lib/apt/periodic/update-succ
 echo 'Acquire::http::Timeout "10"' > /etc/apt/apt.conf.d/10AptTimeout
 
 sed -i 's/8192/16384/g' /etc/sysctl.conf
+sed -i 's/WPA_SUP_PIDFILE="\/var\/run\//WPA_SUP_PIDFILE="\/root\//g' /etc/wpa_supplicant/functions.sh
 
 #Resize SD upon next boot
 update-rc.d firstrun defaults
