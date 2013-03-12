@@ -66,7 +66,7 @@ sudo sed -i 's/\x8d\x04\x35\x91/\xcd\x0c\x99\x00/g' drivers/media/dvb/dvb-usb/dv
 sudo make modules_install ARCH=arm CROSS_COMPILE=/usr/bin/ CONFIG_LIRC_STAGING=y CONFIG_LIRC_RPI=m CONFIG_I2C_DEV=m CONFIG_LIRC_RP1=m CONFIG_LIRC_XBOX=m INSTALL_MOD_PATH=/
 
 #Implement the new kernel
-cp arch/arm/boot/Image /boot/kernel.img
+cp arch/arm/boot/zImage /boot/kernel.img
 
 #Reboot
 reboot
