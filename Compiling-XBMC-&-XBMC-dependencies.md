@@ -27,6 +27,7 @@
 # 4. Compiling libshairport
 # 5. Compiling XBMC
 # 6. Compiling PVR Addons
+# 7. Compiling xbmc-wiiremote
 
 # Make sure you run the resize sd in xbian-config. 8GB+ SD Card recommended.
 
@@ -173,6 +174,12 @@
 	sh autogen.sh
 	./configure --prefix=/usr/local
 	make install
+
+# 7. Compiling xbmc-wiiremote
+        cd /opt/xbmc/tools/EventClients/Clients/WiiRemote/
+        make
+        cp WiiUse_WiiRemote /usr/local/bin/xbmc-wiiremote
+        chmod +x /usr/local/bin/xbmc-wiiremote       
 
 # Many thanks to http://www.raspbian.org/RaspbianXBMC !
 ```
