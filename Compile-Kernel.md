@@ -32,11 +32,11 @@ sudo git clone --depth 5 git://github.com/raspberrypi/linux.git
 cd linux
 
 #Download xbian .config file
-sudo wget https://raw.github.com/xbianonpi/xbian/master/Patches/kernel/.config
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/kernel/.config
 
 #Download and apply patches
-sudo wget https://raw.github.com/xbianonpi/xbian/master/Patches/kernel/xbian_dvb_usb_it913xv.patch
-sudo wget https://raw.github.com/xbianonpi/xbian/master/Patches/kernel/xbian_lirc_kernel.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/kernel/xbian_dvb_usb_it913xv.patch
+sudo wget https://raw.github.com/xbianonpi/xbian-patches/master/kernel/xbian_lirc_kernel.patch
 sudo patch -p1 < xbian_dvb_usb_it913xv.patch
 sudo patch -p1 < xbian_lirc_kernel.patch
 
