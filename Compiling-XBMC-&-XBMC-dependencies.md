@@ -89,9 +89,7 @@
    	# Cloning xbmc
 	mkdir /opt
    	cd /opt/
-
-	# IMPORTANT! If you want to compile XBMC 13 remove '-b Frodo' from the next line
-   	git clone --depth 5 -b Frodo git://github.com/xbmc/xbmc.git
+   	git clone --depth 5 -b master git://github.com/xbmc/xbmc.git
 	
 	# Make sure kernel environment are unset
 	unset TARGET_SUBARCH TARGET_CPU TARGET_FLOAT TARGET_FPU TARGET_FPU_FLAGS TARGET_EXTRA_FLAGS TARGET_COPT TARGET_LOPT TARGET_INCLUDES CFLAGS CXXFLAGS LDFLAGS
@@ -137,9 +135,7 @@
     	# Applying patches
 	wget https://raw.github.com/xbianonpi/xbian-patches/master/xbmc/patch-XBMC.sh
 	chmod +x patch-XBMC.sh
-
-	# IMPORTANT! Change 12 to 13 if you want to compile XBMC 13
- 	sh patch-XBMC.sh 12
+ 	sh patch-XBMC.sh 
 	
 
 	sed -i 's/USE_BUILDROOT=1/USE_BUILDROOT=0/' tools/rbp/setup-sdk.sh
