@@ -1,4 +1,4 @@
-```
+```shell
 #Copyright 2012 CurlyMo, Koen Kanters, Robin Nilsson, Belese <development@xbian.org>
 #
 #This file is part of XBian - XBMC on the Raspberry Pi.
