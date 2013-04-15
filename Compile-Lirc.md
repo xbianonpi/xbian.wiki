@@ -42,7 +42,7 @@ sudo patch -p1 < 02-lirc_xbian.patch
 sudo patch -p1 < 03-lirc_xbian.patch
 sudo patch -p1 < 04-lirc_xbian.patch
 sudo patch -p1 < 05-lirc_xbian.patch
-sudo ./configure ./configure --host=arm --with-moduledir=/lib/modules/3.6.11+/kernel/drivers/staging/media/lirc/ --with-kerneldir=/opt/linux --with-transmitter --with-igor --with-driver=all CROSS_COMPILE=/usr/src/tools/arm-bcm2708/arm-bcm2708-linux-gnueabi/bin/arm-bcm2708-linux-gnueabi- LC_CTYPE=en_US.UTF-8
+sudo ./configure --host=arm --with-moduledir=/lib/modules/3.6.11+/kernel/drivers/staging/media/lirc/ --with-kerneldir=/opt/linux --with-transmitter --with-igor --with-driver=all CROSS_COMPILE=/usr/src/tools/arm-bcm2708/arm-bcm2708-linux-gnueabi/bin/arm-bcm2708-linux-gnueabi- LC_CTYPE=en_US.UTF-8
 sudo make CROSS_COMPILE=/usr/src/tools/arm-bcm2708/arm-bcm2708-linux-gnueabi/bin/arm-bcm2708-linux-gnueabi- LC_CTYPE=en_US.UTF-8
 sudo make install CROSS_COMPILE=/usr/src/tools/arm-bcm2708/arm-bcm2708-linux-gnueabi/bin/arm-bcm2708-linux-gnueabi- LC_CTYPE=en_US.UTF-8
 ```
