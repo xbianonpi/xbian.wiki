@@ -89,6 +89,8 @@
    	# Cloning xbmc
 	mkdir /opt
    	cd /opt/
+
+        # If you want to compile Frodo instead of Gotham change -b master to -b Frodo
    	git clone --depth 5 -b master git://github.com/xbmc/xbmc.git
 	
 	# Make sure kernel environment are unset
@@ -135,6 +137,8 @@
     	# Applying patches
 	wget https://raw.github.com/xbianonpi/xbian-patches/master/xbmc/patch-XBMC.sh
 	chmod +x patch-XBMC.sh 
+
+        # If you want to compile Frodo instead of Gotham replace 13 with 12
  	sh patch-XBMC.sh 13
 	
 
