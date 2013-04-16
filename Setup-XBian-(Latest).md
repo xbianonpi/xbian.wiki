@@ -225,6 +225,8 @@ echo 'Acquire::http::Timeout "10"' > /etc/apt/apt.conf.d/10AptTimeout
 
 sed -i 's/WPA_SUP_PIDFILE="\/var\/run\//WPA_SUP_PIDFILE="\/root\//g' /etc/wpa_supplicant/functions.sh
 
+chown xbian:xbian /home/xbian/.bashrc
+
 #Resize SD upon next boot
 update-rc.d firstrun defaults
 
