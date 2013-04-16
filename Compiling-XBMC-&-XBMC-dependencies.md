@@ -134,8 +134,8 @@
 
     	# Applying patches
 	wget https://raw.github.com/xbianonpi/xbian-patches/master/xbmc/patch-XBMC.sh
-	chmod +x patch-XBMC.sh
- 	sh patch-XBMC.sh 
+	chmod +x patch-XBMC.sh 
+ 	sh patch-XBMC.sh 13
 	
 
 	sed -i 's/USE_BUILDROOT=1/USE_BUILDROOT=0/' tools/rbp/setup-sdk.sh
