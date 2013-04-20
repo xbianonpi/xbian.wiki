@@ -219,6 +219,12 @@ apt-get autoremove -y
 echo "evdev" >> /etc/modules
 echo "frandom" >> /etc/modules
 
+mv /dev/urandom /dev/urandom.orig
+ln -s /dev/frandom /dev/urandom
+
+mv /dev/random /dev/random.orig
+ln -s /dev/erandom /dev/random
+
 echo 'man-db man-db/auto-update boolean false' |sudo debconf-set-selections
 
 echo 'APT::Update::Post-Invoke-Success {"touch /var/lib/apt/periodic/update-success-stamp 2>/dev/null || true";};' > /etc/apt/apt.conf.d/15update-stamp
