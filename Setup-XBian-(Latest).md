@@ -1,5 +1,5 @@
 ```shell
-#Copyright 2012 CurlyMo, Koen Kanters, Robin Nilsson, Belese <development@xbian.org>
+#Copyright 2012 CurlyMo, Koen Kanters, Robin Nilsson, Belese, mk01 <development@xbian.org>
 #
 #This file is part of XBian - XBMC on the Raspberry Pi.
 #
@@ -217,6 +217,7 @@ apt-get install -y xbian-update
 apt-get autoremove -y
 
 echo "evdev" >> /etc/modules
+echo "frandom" >> /etc/modules
 
 echo 'man-db man-db/auto-update boolean false' |sudo debconf-set-selections
 
