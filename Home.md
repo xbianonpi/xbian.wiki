@@ -4,7 +4,7 @@
 **Compiling**
 * [Compiling XBian](https://github.com/xbianonpi/xbian/wiki/Setup-XBian-%28Latest%29)
 * [Compiling XBMC & XBMC dependencies](https://github.com/xbianonpi/xbian/wiki/Compiling-XBMC-&-XBMC-dependencies)
-* [Compiling the Linux kernel](https://github.com/xbianonpi/xbian/wiki/Compile-Kernel)
+* [Compiling the Linux kernel & Raspberry Pi firmware](https://github.com/xbianonpi/xbian/wiki/Compile-Kernel)
 * [Compiling Lirc](https://github.com/xbianonpi/xbian/wiki/Compile-Lirc)
 
 <hr>
