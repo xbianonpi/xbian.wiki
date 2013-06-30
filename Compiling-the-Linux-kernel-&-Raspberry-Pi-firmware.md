@@ -69,4 +69,12 @@ rm -rf opt/vc/src hardfp
 cp -R * /opt/raspberry/kernelandfirmware
 
 #Now copy all content of /opt/raspberry/kernelandfirmware to the root filesystem of your XBian installation
+
+### 
+### Last step, important:
+### On version beta1 and higher, initramfs.gz needs to be properly recreated after kernel/modules update. 
+### As a last step (after kernel.img is inside /boot and modules under /lib/modules) run the following 
+### command (3.x.y should reflect your new installed kernel version if different from current (output of 
+### "uname -r"). version must be one of /lib/modules/*). 
+xbian-update-initramfs 3.x.y
 ```
