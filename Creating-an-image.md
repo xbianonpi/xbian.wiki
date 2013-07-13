@@ -2,7 +2,7 @@
 
 SSH into your XBian installation and execute the following commands
 
-`# Make sure all packages are up-to-date & clean APT/DPKG to free up space
+```# Make sure all packages are up-to-date & clean APT/DPKG to free up space
 sudo su # default password = raspberry
 stop xbmc
 sudo apt-get update
@@ -49,4 +49,4 @@ rm /var/swapfile
 sudo halt
 
 # Unplug the power now and put your SD card into your computer, for this guide we used a Ubuntu 13.04 virtual machine
-`
+```
