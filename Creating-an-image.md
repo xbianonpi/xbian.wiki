@@ -87,7 +87,8 @@ umount ./part2mount
 losetup -d /dev/loop0
 dd if=part2 of=part2image bs=512 count=[sizefromdmesg]/512 
 
-# Creating part1 of the image, in the next step remember the starting block size of second partition on the SD card as [startingblockfromfdisk]
+# Creating part1 of the image, in the next step remember the starting block size 
+# of the second partition on the SD card as [startingblockfromfdisk]
 sudo fdisk -l
 
 # In the next step, change /dev/sdc to your own value
