@@ -1,5 +1,3 @@
-# Preparing the SD card
-
 SSH into your XBian installation and execute the following commands
 
 ```# Make sure all packages are up-to-date & clean APT/DPKG to free up space
