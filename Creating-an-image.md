@@ -31,7 +31,7 @@ sudo depmod -a
 sudo ldconfig
 
 # Manually check /home/xbian for leftovers (like logs) and remove them 
-# Manually check /lib/modules for leftovers (like module maps for unused kernels)
+# Manually check /lib/modules for leftovers (for unused kernel versions modules)
 # Manually check /etc/apt/sources.list (for unwanted deb sources)
 
 # Remove lirc backup files, remove unwanted files and clear logs
