@@ -80,10 +80,10 @@ btrfs filesystem res -100M part2mount
 # Remember the BTRFS partition size, remember this as [sizefromdmesg]
 dmesg | tail 
 
-# Creating part2 of the image, replace [sizefromdmesg] with your result of the previous step
+# Creating part2 of the image, replace [sizefromdmesg] divided by 512 with your result of the previous step
 umount ./part2mount
 losetup -d /dev/loop0
-dd if=part2 of=part2image bs=512 count=[sizefromdmesg]/512 
+dd if=part2 of=part2image bs=512 count=[sizefromdmesgdividedby512]
 
 # Creating part1 of the image, in the next step remember the starting block size 
 # of the second partition on the SD card as [startingblockfromfdisk]
