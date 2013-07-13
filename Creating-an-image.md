@@ -3,13 +3,13 @@ SSH into your XBian installation and execute the following commands
 ```# Make sure all packages are up-to-date & clean APT/DPKG to free up space
 sudo su # default password = raspberry
 stop xbmc
-sudo apt-get update
-sudo apt-get upgrade -y
-sudo apt-get autoremove -y
-sudo apt-get purge -y $(dpkg --get-selections | grep deinstall | awk '{print $1}')
-sudo apt-get clean
-sudo dpkg --clear-avail
-sudo dpkg --configure -a
+apt-get update
+apt-get upgrade -y
+apt-get autoremove -y
+apt-get purge -y $(dpkg --get-selections | grep deinstall | awk '{print $1}')
+apt-get clean
+dpkg --clear-avail
+dpkg --configure -a
 
 # Clean XBMC configuration, don't execute this if you want to keep your XBMC configuration
 rm -r /home/xbian/.xbmc/media
@@ -27,8 +27,8 @@ rm -r /home/xbian/.xbmc/userdata/playlists
 rm -r /home/xbian/.xbmc/userdata/profiles.xml
 
 # Link libraries & handle dependency descriptions for loadable kernel modules  
-sudo depmod -a
-sudo ldconfig
+depmod -a
+ldconfig
 
 # Manually check /home/xbian for leftovers (like logs) and remove them 
 # Manually check /lib/modules for leftovers (for unused kernel versions modules)
