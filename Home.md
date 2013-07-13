@@ -6,6 +6,7 @@
 * [Compiling XBMC & XBMC dependencies](https://github.com/xbianonpi/xbian/wiki/Compiling-XBMC-&-XBMC-dependencies)
 * [Compiling the Linux kernel & Raspberry Pi firmware](https://github.com/xbianonpi/xbian/wiki/Compiling-the-Linux-kernel-&-Raspberry-Pi-firmware)
 * [Compiling Lirc](https://github.com/xbianonpi/xbian/wiki/Compile-Lirc)
+* [Creating an image](https://github.com/xbianonpi/xbian/wiki/Creating-an-image)
 
 <hr>
 **Important links**
