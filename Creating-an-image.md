@@ -100,5 +100,5 @@ cat part2image >> xbianimage
 fdisk xbianimage
 # Now press: d, 2, n, p, 2, enter, enter, w, enter
 
-# xbianimage is the resulting image file
+# Done! :) (xbianimage is the resulting image file)
 ```
