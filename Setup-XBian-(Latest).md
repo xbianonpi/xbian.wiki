@@ -17,11 +17,7 @@
 #with XBian. If not, see <http://www.gnu.org/licenses/>
 #
 
-# - IMPORTANT - 
-# Restore the official Raspbian image from: http://www.raspberrypi.org/downloads to your 
-#SD card (28-10-2012). First boot: Select 'Finish' to dimiss initial tutorial (raspi-config). 
-#SSH will be running (on bootup, IP is printed in logs). 
-#Now SSH into your Pi with the following credentials Username: pi Password: raspberry
+# For this guide we used the latest XBian image
 
 #Removing unnecessary packages and installing required packages
 sudo su
