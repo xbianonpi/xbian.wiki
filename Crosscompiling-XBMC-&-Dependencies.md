@@ -1,3 +1,4 @@
+```
 #
 #Copyright 2012 Koen Kanters, Raspbian
 #This file is part of XBian - XBMC on the Raspberry Pi.
@@ -20,16 +21,45 @@
 
 # Chapters
 # 1. Cloning & setting up the buildfs
-# 2. Compiling taglib (XBMC dependency)
-# 3. Compiling libcec 
-# 4. Compiling libshairport
-# 5. Compiling XBMC
-# 6. Compiling PVR Addons
-# 7. Compiling xbmc-wiiremote
+# 2. Compiling XBMC
+# More to come!
 
 # 1. Cloning & setting up the buildfs
 
-# Execute all steps as super user
+  # Execute all steps as super user
   sudo su 
 
-# Cloning and setting up the repo
+  # Cloning and setting up the repo
+  cd /opt
+  git clone --depth 5 https://github.com/xbianonpi/buildfs.git buildfs
+  cp /etc/network/interfaces buildfs/etc/network/interfaces
+  cp /etc/resolv.conf buildfs/etc/resolv.conf
+  mount proc -t proc buildfs/proc
+  chroot buildfs
+
+
+# 2. Compiling XBMC
+  cd /opt
+  
+  # If you want to compile XBMC Gotham replace "Frodo" with "Master"
+  git clone --depth 5 -b Frodo https://github.com/xbmc/xbmc xbmc
+  cd xbmc
+
+  # Patching XBMC
+  wget https://raw.github.com/xbianonpi/xbian-patches/buildfs/xbmc/patch-XBMC.sh
+  chmod +x patch-XBMC.sh
+
+  # If you want to compile XBMC Gotham replace "12" with "13"
+  sh patch-XBMC.sh 12
+
+  # Building XBMC
+  sh tools/rbp/setup-sdk.sh
+  make -C tools/rbp/depends/xbmc
+  make # U can use "Make -j" to compile multiprocessor
+  
+  # Preparing XBMC binaries
+  mkdir /opt/xbmc-bin
+  make DESTDIR="/opt/xbmc-bin" install 
+
+  # The XBMC binaries can now be found in /opt/xbmc-bin, you can copy these over to your Raspberry Pi
+```
