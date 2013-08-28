@@ -56,11 +56,20 @@ mkdir xbian
 cd ~/xbian
 mkdir part2mount
 
-# Setting up the BTRFS image
-dd if=/dev/zero of=part2 bs=1M count=1100
-losetup /dev/loop0 part2
-mkfs.btrfs -L xbian-root-btrfs /dev/loop0
-mount -o compress=lzo /dev/loop0 part2mount/
+# Setting up the image
+dd if=/dev/zero of=xbian.img bs=1M count=1100
+#setup bootable FAT32 partition and data
+echo "2048,69632,b,*," | sfdisk -u S -N1 -H 4 -S 16 -q xbian.img
+echo "71680,+,83,," | sfdisk -u S -N2 -H 4 -S 16 -q xbian.img
+# lets map them to loop devices
+kpartx -s -l xbian.img -av
+
+#let's copy the FAT32 from any inage on SD card
+sudo dd if=/dev/sdc1 of=/dev/loop0p1 bs=512 
+
+
+mkfs.btrfs -L xbian-root-btrfs /dev/loop0p2
+mount -o compress=lzo /dev/loop0p2 part2mount/
 
 # Setting up BTRFS directoy structure & snapshots
 btrfs sub create part2mount/root
@@ -81,19 +90,8 @@ btrfs filesystem res -100M part2mount
 dmesg | tail 
 
 # Creating part2 of the image, replace [sizefromdmesg] divided by 512 with your result of the previous step
-umount ./part2mount
-losetup -d /dev/loop0
-dd if=part2 of=part2image bs=512 count=[sizefromdmesgdividedby512]
-
-# Creating part1 of the image, in the next step remember the starting block size 
-# of the second partition on the SD card as [startingblockfromfdisk]
-sudo fdisk -l
-
-# In the next step, change /dev/sdc to your own value
-sudo dd if=/dev/sdc of=xbianimage bs=512 count=[startingblockfromfdisk]
-
-# Combine part1 & part2
-cat part2image >> xbianimage
+kpartx -d xbian.img
+dd if=xbian.img of=xbian.compact.img bs=512 count=[71679 + sizefromdmesgdividedby512]
 
 # Correct the partition table
 fdisk xbianimage
