@@ -31,11 +31,11 @@
 
   # Cloning and setting up the repo
   cd /opt
-  git clone --depth 5 https://github.com/xbianonpi/buildfs.git buildfs
-  cp /etc/network/interfaces buildfs/etc/network/interfaces
-  cp /etc/resolv.conf buildfs/etc/resolv.conf
-  mount proc -t proc buildfs/proc
-  chroot buildfs
+  wget https://downloads.sourceforge.net/project/xbian/development/buildfs.tar.gz?r=&ts=1378574307&use_mirror=freefr -O buildfs.tar.gz
+  cp /etc/network/interfaces /opt/buildfs/etc/network/interfaces
+  cp /etc/resolv.conf /opt/buildfs/etc/resolv.conf
+  mount proc -t proc /opt/buildfs/proc
+  chroot /opt/buildfs
 
 
 # 2. Compiling XBMC
