@@ -19,11 +19,6 @@
 
 # For this guide we used Ubuntu 13.04 64-bit, other distributions should also work but are not tested
 
-# Chapters
-# 1. Cloning & setting up the buildfs
-# 2. Compiling XBMC
-# More to come!
-
 # 1. Cloning & setting up the buildfs
 
   # Execute all steps as super user
@@ -41,12 +36,15 @@
 # 2. Compiling XBMC
   cd /opt
   
-  # If you want to compile XBMC Gotham replace "Frodo" with "Master"
-  git clone --depth 5 -b Frodo https://github.com/xbmc/xbmc xbmc
-  cd /opt/xbmc
+  # If you want to compile XBMC Gotham
+  git clone --depth 5 -b master https://github.com/xbmc/xbmc xbmc
 
+  # If you want to compile XBMC Frodo
+  git clone -b openelec-Frodo https://github.com/OpenELEC/xbmc.git xbmc
+  
   # Patching XBMC
-  wget https://raw.github.com/xbianonpi/xbian-patches/buildfs/xbmc/patch-XBMC.sh
+  cd /opt/xbmc
+  wget https://raw.github.com/xbianonpi/xbian-patches/master/xbmc/patch-XBMC.sh
   chmod +x patch-XBMC.sh
 
   # If you want to compile XBMC Gotham replace "12" with "13"
