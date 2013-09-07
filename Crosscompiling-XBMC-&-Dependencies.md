@@ -43,7 +43,7 @@
   
   # If you want to compile XBMC Gotham replace "Frodo" with "Master"
   git clone --depth 5 -b Frodo https://github.com/xbmc/xbmc xbmc
-  cd xbmc
+  cd /opt/xbmc
 
   # Patching XBMC
   wget https://raw.github.com/xbianonpi/xbian-patches/buildfs/xbmc/patch-XBMC.sh
@@ -62,4 +62,52 @@
   make DESTDIR="/opt/xbmc-bin" install 
 
   # The XBMC binaries can now be found in /opt/xbmc-bin, you can copy these over to your Raspberry Pi
+
+
+# 3. Compiling libcec
+  cd /opt
+  git clone -b master https://github.com/Pulse-Eight/libcec.git libcec
+  cd /opt/libcec
+  project/RPi/build.sh /usr/local
+  
+  # Preparing libcec 
+  mkdir /opt/libcec-bin
+  make DESTDIR="/opt/libcec-bin" install
+
+  # The libcec binaries can now be found in /opt/libcec-bin, you can copy these over to your Raspberry Pi
+
+
+# 3. Compiling PVR addons
+  cd /opt
+  git clone git://github.com/opdenkamp/xbmc-pvr-addons.git pvr
+  cd /opt/pvr
+  export LD=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ld
+  export CC=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-gcc
+  export CXX=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-g++
+  export OBJDUMP=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-objdump
+  export RANLIB=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ranlib
+  export STRIP=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-strip
+  export AR=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ar
+  ./bootstrap
+  ./configure --prefix=/usr/local --enable-addons-with-dependencies --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
+
+   # Preparing PVR binaries
+   mkdir /opt/pvr-bin
+   make DESTDIR="/opt/pvr-bin" install
+  
+   # The PVR binaries can now be found in /opt/pvr-bin, you can copy these over to your Raspberry Pi
+
+
+# 4. Compiling XVDR addons
+   cd /opt
+   git clone git://github.com/pipelka/xbmc-addon-xvdr.git xvdr
+   cd /opt/xvdr
+   sh autogen.sh
+   ./configure --prefix=/usr/local/share/xbmc  --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
+   
+   # Preparing XVDR binaries
+   mkdir /opt/xvdr-bin
+   make DESTDIR="/opt/xvdr-bin" install
+
+   # The XVDR binaries can now be found in /opt/xvdr-bin, you can copy these over to your Raspberry Pi
 ```
