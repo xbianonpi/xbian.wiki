@@ -75,7 +75,7 @@
   # The libcec binaries can now be found in /opt/libcec-bin, you can copy these over to your Raspberry Pi
 
 
-# 3. Compiling PVR addons
+# 4. Compiling PVR addons
   cd /opt
   git clone git://github.com/opdenkamp/xbmc-pvr-addons.git pvr
   cd /opt/pvr
@@ -96,7 +96,7 @@
    # The PVR binaries can now be found in /opt/pvr-bin, you can copy these over to your Raspberry Pi
 
 
-# 4. Compiling XVDR addons
+# 5. Compiling XVDR addons
    cd /opt
    git clone git://github.com/pipelka/xbmc-addon-xvdr.git xvdr
    cd /opt/xvdr
