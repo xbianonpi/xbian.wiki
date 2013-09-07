@@ -17,7 +17,9 @@
 #with XBian. If not, see <http://www.gnu.org/licenses/>
 #
 
-# For this guide we used Ubuntu 13.04 64-bit, other distributions should also work but are not tested
+# NOTES
+# - We will be using crosscompiling to reduce compilation time
+# - For this guide we used Ubuntu 13.04 64-bit, other distributions should also work but are not tested
 
 # 1. Cloning & setting up the buildfs
 
