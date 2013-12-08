@@ -2,7 +2,6 @@
 
 <hr>
 **Guides**
-* [Compiling XBian](https://github.com/xbianonpi/xbian/wiki/Setup-XBian-%28Latest%29)
 * [Compiling XBMC & dependencies](https://github.com/xbianonpi/xbian/wiki/Compiling-XBMC-&-Dependencies)
 * [Compiling the Linux kernel & Raspberry Pi firmware](https://github.com/xbianonpi/xbian/wiki/Compiling-the-Linux-kernel-&-Raspberry-Pi-firmware)
 * [Compiling Lirc](https://github.com/xbianonpi/xbian/wiki/Compile-Lirc)
