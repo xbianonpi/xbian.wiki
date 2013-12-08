@@ -91,23 +91,42 @@
   ./bootstrap
   ./configure --prefix=/usr/local --enable-addons-with-dependencies --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
 
-   # Preparing PVR binaries
-   mkdir /opt/pvr-bin
-   make DESTDIR="/opt/pvr-bin" install
+  # Preparing PVR binaries
+  mkdir /opt/pvr-bin
+  make DESTDIR="/opt/pvr-bin" install
   
-   # The PVR binaries can now be found in /opt/pvr-bin, you can copy these over to your Raspberry Pi
+  # The PVR binaries can now be found in /opt/pvr-bin, you can copy these over to your Raspberry Pi
 
 
 # 5. Compiling XVDR addons
-   cd /opt
-   git clone git://github.com/pipelka/xbmc-addon-xvdr.git xvdr
-   cd /opt/xvdr
-   sh autogen.sh
-   ./configure --prefix=/usr/local/share/xbmc  --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
+  cd /opt
+  export LD=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ld
+  export CC=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-gcc
+  export CXX=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-g++
+  export OBJDUMP=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-objdump
+  export RANLIB=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ranlib
+  export STRIP=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-strip
+  export AR=/toolchain/arm-bcm2708hardfp-linux-gnueabi/bin/arm-bcm2708hardfp-linux-gnueabi-ar
+  git clone git://github.com/pipelka/xbmc-addon-xvdr.git xvdr
+  cd /opt/xvdr
+  sh autogen.sh
+  ./configure --prefix=/usr/local/share/xbmc  --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
    
-   # Preparing XVDR binaries
-   mkdir /opt/xvdr-bin
-   make DESTDIR="/opt/xvdr-bin" install
+  # Preparing XVDR binaries
+  mkdir /opt/xvdr-bin
+  make DESTDIR="/opt/xvdr-bin" install
 
-   # The XVDR binaries can now be found in /opt/xvdr-bin, you can copy these over to your Raspberry Pi
+  # The XVDR binaries can now be found in /opt/xvdr-bin, you can copy these over to your Raspberry Pi
+
+
+# 6. Compiling shairplay
+  cd /opt
+  git clone https://github.com/juhovh/shairplay.git shairplay
+  cd /opt/shairplay
+  ./autogen.sh
+  ./configure --prefix=/usr  --host=arm-bcm2708hardfp-linux-gnueabi --build=i686-linux
+  make
+  make DESTDIR="/opt/shairplay-bin" install
+
+  # The XVDR binaries can now be found in /opt/shairplay-bin, you can copy these over to your Raspberry Pi
 ```
