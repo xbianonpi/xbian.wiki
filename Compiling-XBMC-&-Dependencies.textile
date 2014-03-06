@@ -28,6 +28,7 @@
 
   # Cloning and setting up the repo
   cd /opt
+  # CurlyMo: Why did no one ran an `apt-get clean` before creating this package?!?
   wget https://downloads.sourceforge.net/project/xbian/development/buildfs.tar.gz?r=&ts=1378574307&use_mirror=freefr -O buildfs.tar.gz
   tar -zxf buildfs.tar.gz
   cp /etc/network/interfaces /opt/buildfs/etc/network/interfaces
