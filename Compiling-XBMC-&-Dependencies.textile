@@ -29,6 +29,7 @@
   # Cloning and setting up the repo
   cd /opt
   wget https://downloads.sourceforge.net/project/xbian/development/buildfs.tar.gz?r=&ts=1378574307&use_mirror=freefr -O buildfs.tar.gz
+  tar -zxf buildfs.tar.gz
   cp /etc/network/interfaces /opt/buildfs/etc/network/interfaces
   cp /etc/resolv.conf /opt/buildfs/etc/resolv.conf
   mount proc -t proc /opt/buildfs/proc
