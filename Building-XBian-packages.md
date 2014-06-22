@@ -32,7 +32,6 @@ chroot ./armhfwheezy debootstrap/debootstrap --second-stage
 ```
 this will install ~150-200mb of packages. we just need few more packages to install to be able later to compile any of XBian's packages. this we will install from upstream repositories and from XBian repository. 
 
-```
 to access upstream repo (in that first case raspberian/armhf/wheezy we edit /etc/apt/sources.list in the chroot ./armhfwheezy directory  again. we put 
 ```
 deb http://mirrordirector.raspbian.org/raspbian/ wheezy main rpi
