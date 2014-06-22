@@ -27,7 +27,7 @@ debootstrap --arch armhf --foreign Wheezy ./armhfwheezy http://mirrordirector.ra
 ```
 after packages are downloaded and command finishes, we have to finalise the install by unpacking and configuring all the packages. this is again handled automatically by debootstrap. just we need it to run in target arch environment via chroot.
 ```
-cp /usr/bin/qemu-arm-static ./armhfwheezy
+cp /usr/bin/qemu-arm-static ./armhfwheezy/usr/bin
 chroot ./armhfwheezy debootstrap/debootstrap --second-stage
 ```
 this will install ~150-200mb of packages. we just need few more packages to install to be able later to compile any of XBian's packages. this we will install from upstream repositories and from XBian repository. 
