@@ -1,4 +1,6 @@
-XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution: these are [Raspbian](http://www.raspbian.org) (_stable_ version, named Wheezy), the leading GNU/Linux distribution for the [Raspberry Pi](http://www.raspberrypi.org) and a vanilla Debian (_testing_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com).
+XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution:
+* [Raspbian](http://www.raspbian.org) (_stable_ version, named Wheezy), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi](http://www.raspberrypi.org);
+* Debian (_testing_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com).
 
 All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even the HummingBoard.
 
