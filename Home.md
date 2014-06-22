@@ -2,7 +2,7 @@
 
 <hr>
 **Guides**
-* [Compiling XBMC & dependencies](https://github.com/xbianonpi/xbian/wiki/Compiling-XBMC-&-Dependencies)
+* [Building XBian]
 
 <hr>
 **Important links**
