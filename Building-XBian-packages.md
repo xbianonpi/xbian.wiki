@@ -1,13 +1,24 @@
-Basically XBian is set of packages/applications/tools, to user delivered in the form of installable .deb packages and installable on top of Debian-based linux distribution. Currently tested distros are Raspbian/Wheezy running as default system on RaspberryPI, Debian/Wheezy and Debian/Jessie running as base system on Cubox-i devicess (Solo, Duo, Quad core including HummingBoard). 
+XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution: these are [Raspbian](http://www.raspbian.org) (_stable_ version, named Wheezy), the leading GNU/Linux distribution for the [Raspberry Pi](http://www.raspberrypi.org) and a vanilla Debian (_testing_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com).
 
-For XBian that means two build platforms. Because armv6 (RPI) and armv7 (IMX6) are binary compatible, it is not needed to build each binary twice. It is needed only in case the target systems use different libraries so the binary would be linked wrong.
+All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even the HummingBoard.
 
-All XBian's packages have own repository all found on github and owned by *xbianonpi* user. Each repository contains all necessary information/sources/patches/scripts/and workflow to allow easy building and deployment. All packages follow same structure and all can be processed automatically by XBian's build scripts located at xbianonpi/xbian. Practically there are needed just three steps for anyone to be able to participate in development and/or just prepare binary for local use or even prepare .deb packages and distribute them for installations. 
+Until decided otherwise, as you may have noticed the 2 platforms use different Debian versions.
 
-1) we need a build system - any Linux (current arch is not important - it can be x86_64, Sparc, ..., even arm). only requirement is to have internet connection, installed git and available packages to install qemu-static and buildingtools. 
-2) we need environment we build into - currently Wheezy like and Jessie like.
-3) just git clone xbian-repo-address 
-4) start the auto build & delivery workflow represented by build.package script and gen.package script
+Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi and ARMv7 (i.MX6) for CuBox-i, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong.
+
+### Repositories
+All of XBian's packages have their own repository. Each repository contains all the necessary build configuration, patches and scripts to allow easy building and deployment.
+All packages follow the same structure and all can be processed automatically by XBian's build scripts located at [xbianonpi/xbian](https://github.com/xbianonpi/xbian).
+
+### I wanna be a developer or create my own package
+If you want to participate in the development of XBian (we'd be more than happy!) or just want to build a package for your own private use, that's _so_ easy:
+
+1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
+
+ Only requirements are a connection to the Internet, Git, [QEMU](http://www.qemu.org) and build tools for the ARM architecture;
+2. create a build environment (_chroot_) for Raspbian Wheezy and/or Debian Jessie (see above);
+3. clone the appropriate repository from GitHub;
+4. in the directory where the repository was cloned, execute the `build.package` script, e.g. `sh build.package`.
 
 the behaviour of the scripts can be set in many ways through config files which are part of build package (nit the scripts), but by default they come preconfigured for following actions:
        a) original sources are cloned locally
