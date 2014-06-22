@@ -2,7 +2,7 @@
 
 <hr>
 **Guides**
-* [Building XBian]
+* [Building](https://github.com/xbianonpi/xbian/wiki/Building-XBian-packages)
 
 <hr>
 **Important links**
