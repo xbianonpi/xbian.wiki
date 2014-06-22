@@ -78,3 +78,7 @@ debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   liba
   libxt-dev  libyajl-dev  lsb-release  nasm  python-dev  python-imaging  python-support  swig
   unzip  yasm  zip  zlib1g-dev libmp3lame-dev libfuse2 doxygen openjdk-7-jre-headless libsdl1.2-dev libsdl-image1.2-dev libltdl7 libavahi-compat-libdnssd1 libao4 locales
 ```
+
+depending on what our interest is in regards to target system,we don't need to deploy both buildsystems. for RPI just armhfwheezy is enough. 
+
+now we only have to clone the repos we want to build into one directory, copy build.package and gen.package from xbianonpi into that dir as well. then just descent into package dir you want to build and run "./run.me". by default this would try to compile .deb packages for all supported architectures. this an be limited by calling "./run.me -m rpi". only for RPI will be prepared.
