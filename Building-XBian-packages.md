@@ -32,7 +32,7 @@ the behaviour of the scripts can be set in many ways through config files which 
 
 We can prepare Wheezy & Jessie environments with help of debootstrap tool available for Debian and Ubuntu systems. 
 ```
-apt-get install debootstrap qemu-user-static
+apt-get install debootstrap qemu-user-static schroot
 ```
 then creating Wheezy env
 ```
@@ -94,6 +94,37 @@ debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   liba
 
 depending on what our interest is in regards to target system,we don't need to deploy both buildsystems. for RPI just armhfwheezy is enough. 
 
+last step is to make armhfwheezy and armhfjessie we created visible for schroot. this is done by editing /etc/schroot/schroot.conf and adding those sections:
+```
+[armhfjessie]
+type=directory
+users=root
+root-users=root
+directory=/mnt/armhfjessie
+
+[armhfwheezy]
+type=directory
+users=root
+root-users=root
+directory=/mnt/armhfwheezy
+```
+
+you can add any user (even not root) as needed and for sure change "directory=" to reflect actual directories you debootstrapped our buildroots into. for simple test we can now try:
+```
+schroot -c armhfwheezy (or armhfjessie)
+```
+if you get output like this and no error, all is fine
+```
+mk@debian:~$ schroot -c armhfjessie
+(armhfjessie)mk@debian:~$ 
+```
+
 now we only have to clone the repos we want to build into one directory, copy build.package and gen.package from xbianonpi into that dir as well. then just descent into package dir you want to build and run "./run.me". by default this would try to compile .deb packages for all supported architectures. this an be limited by calling "./run.me -m rpi". only for RPI will be prepared.
+
+build scripts are able to utilise all available CPUs in the system for parallel building. to allow that, export MAKEFLAGS='-jX' where X the degree of parallel processes allowed. usually this is set to match number of CPUs so general approach would be for instance putting following line into ~/.profile
+```
+export MAKEFLAGS="-j$(grep -c processor /proc/cpuinfo )"
+```
+
 
 mk
