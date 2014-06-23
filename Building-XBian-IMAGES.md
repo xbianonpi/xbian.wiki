@@ -14,9 +14,8 @@ The Image creation tool depends on few packages, let's install them:
 apt-get install debootstrap qemu-user-static schroot kpartx parted btrfs-tools dosfstools u-boot-tools
 ```
 
-then just proceed to the folder where your cloned **xbianonpi/xbian** is located and start the process
+then just proceed to the folder where your cloned **xbianonpi/xbian** is located, descent into it and start the process
 ```
-cd xbian-build-img
 ./run.me --arch PLATFORM-TO-BUILD-FOR
 ```
 
