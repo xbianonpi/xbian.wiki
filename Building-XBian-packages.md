@@ -36,7 +36,7 @@ apt-get install debootstrap qemu-user-static schroot kpartx parted btrfs-tools
 ```
 then creating Wheezy env
 ```
-debootstrap --arch armhf --foreign Wheezy ./armhfwheezy http://mirrordirector.raspbian.org/raspbian/
+debootstrap --no-check-gpg --arch armhf --foreign Wheezy ./armhfwheezy http://mirrordirector.raspbian.org/raspbian/
 ```
 after packages are downloaded and command finishes, we have to finalise the install by unpacking and configuring all the packages. this is again handled automatically by debootstrap. just we need it to run in target arch environment via chroot.
 ```
@@ -69,7 +69,7 @@ debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   liba
 commands will change only slightly for armhfjessie
 then creating Wheezy env
 ```
-debootstrap --arch armhf --foreign Jessie ./armhfjessie http://ftp.us.debian.org/debian
+debootstrap --no-check-gpg --arch armhf --foreign Jessie ./armhfjessie http://ftp.us.debian.org/debian
 ```
 after packages are downloaded and command finishes, we have to finalise the install by unpacking and configuring all the packages. this is again handled automatically by debootstrap. just we need it to run in target arch environment via chroot.
 ```
