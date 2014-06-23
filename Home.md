@@ -3,7 +3,7 @@
 <hr>
 **Guides**
 * [Building](https://github.com/xbianonpi/xbian/wiki/Building-XBian-packages)
-* [Creating Images](https://github.com/xbianonpi/xbian/wiki/Building-XBian-IMAGES)
+* [Creating Images for distribution](https://github.com/xbianonpi/xbian/wiki/Building-XBian-IMAGES)
 
 <hr>
 **Important links**
