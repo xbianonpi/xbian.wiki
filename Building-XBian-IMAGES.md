@@ -1,4 +1,4 @@
-_this workflows and tools delivered by XBian are still under testing/development. structures, command, requirement may change anytime without further notice. if inconsistence is found or bug within scripts it has to be reported as for any other XBian component at [git's issue tracker](https://github.com/xbianonpi/xbian/issues). at this very moment not all XBian repositories have been converted to the new structure. as the toolchain matures, we are adding more repositories_
+_this workflows and tools delivered by XBian are still under testing/development. structures, commands, requirement may change anytime without further notice. if inconsistence is found or bug within scripts it has to be reported as for any other XBian component at [git's issue tracker](https://github.com/xbianonpi/xbian/issues). at this very moment not all XBian repositories have been converted to the new structure. as the toolchain matures, we are adding more repositories_
 
 To create XBian Images you don't need to compile anything as they are all already precompiled by us and distributed via public APT repository.
 
