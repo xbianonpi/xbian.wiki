@@ -34,7 +34,6 @@ We can prepare Wheezy & Jessie environments with help of debootstrap tool availa
 ```
 apt-get install debootstrap qemu-user-static schroot kpartx parted btrfs-tools dosfstools u-boot-tools
 ```
-(YOU DON'T NEED TO PROCEED FURTHER IN CASE YOU WANT JUST CREATE .IMGs AND YOU WILL NEVER BUILD PACKAGES/PROCESS REPOSITORIES)
 
 then creating Wheezy env
 ```
