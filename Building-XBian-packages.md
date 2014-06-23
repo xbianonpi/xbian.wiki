@@ -20,14 +20,11 @@ If you want to participate in the development of XBian (we'd be more than happy!
  Only requirements are a connection to the Internet, Git, [QEMU](http://www.qemu.org) and build tools for the ARM architecture;
 2. create a build environment (_chroot_) for Raspbian Wheezy and/or Debian Jessie (see above);
 3. clone xbianonpi/xbian repository
-
 ```git clone https://github.com/xbianonpi/xbian```
 4. into cloned xbianonpi/xbian clone the appropriate repository from GitHub;
- 
-```cd xbian; git clone XXX```
+ ```cd xbian; git clone XXX```
 5. in the directory where the repository was cloned, execute the **run.me** script.
- 
-```cd XXX; ./run.me --arch ARCH-TO-BUILD-FOR```
+ ```cd XXX; ./run.me --arch ARCH-TO-BUILD-FOR```
 
 the behaviour of the scripts can be set in many ways through config files which are part of build package (nit the scripts), but by default they come preconfigured for following actions:
        a) original sources are cloned locally
