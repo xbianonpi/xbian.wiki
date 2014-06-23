@@ -19,11 +19,14 @@ If you want to participate in the development of XBian (we'd be more than happy!
 
  Only requirements are a connection to the Internet, Git, [QEMU](http://www.qemu.org) and build tools for the ARM architecture;
 2. create a build environment (_chroot_) for Raspbian Wheezy and/or Debian Jessie (see above);
-3. clone xbianonpi/xbian repository 
+3. clone xbianonpi/xbian repository
+
 ```git clone https://github.com/xbianonpi/xbian```
-4. into cloned xbianonpi/xbian clone the appropriate repository from GitHub; 
+4. into cloned xbianonpi/xbian clone the appropriate repository from GitHub;
+ 
 ```cd xbian; git clone XXX```
-5. in the directory where the repository was cloned, execute the **run.me** script. 
+5. in the directory where the repository was cloned, execute the **run.me** script.
+ 
 ```cd XXX; ./run.me --arch ARCH-TO-BUILD-FOR```
 
 the behaviour of the scripts can be set in many ways through config files which are part of build package (nit the scripts), but by default they come preconfigured for following actions:
@@ -125,6 +128,7 @@ mk@debian:~$ schroot -c armhfjessie
 ```
 
 now we only have to clone the repos we are interested in. then just descent into package dir you want to build and run "./run.me". by default this would try to compile .deb packages for all supported architectures and configure branches. this can be limited by calling "./run.me --arch rpi". only for RPI will be prepared. 
+
 (each platform/branch target is configured as separate directory under ./build. it is containing related config files and that's also the directory where finally .deb file will be stored. each directory name as seen there is valid --arch PARAM)
 
 build scripts are able to utilise all available CPUs in the system for parallel building. to allow that, export MAKEFLAGS='-jX' where X the degree of parallel processes allowed. usually this is set to match number of CPUs so general approach would be for instance putting following line into ~/.profile
