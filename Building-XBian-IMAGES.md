@@ -1,3 +1,5 @@
+_this workflows and tools used delivered by XBian are still under testing/development. structures, command, requirement may change anytime without further notice. if inconsistence is found or bug within scripts it has to be reported as for any other XBian component at [git's issue tracker](https://github.com/xbianonpi/xbian/issues). at this very moment not all XBian repositories have been converted to the new structure. as the toolchain matures, we are adding more repositories_
+
 To create XBian Images you don't need to compile anything as they are all already precompiled by us and distributed via public APT repository.
 
 Tool we provide for Images creation will (as part of it's process) download what's needed automatically. Despite that please take the time and read also [Building XBian packages](https://github.com/xbianonpi/xbian/wiki/Building-XBian-packages).
@@ -19,3 +21,6 @@ cd xbian-build-img
 ```
 
 where PLATFORM-TO-BUILD-FOR is currently one of **rpi** and **imx6** .
+
+mk & anaconda
+2014
