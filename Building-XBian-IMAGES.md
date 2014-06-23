@@ -2,7 +2,7 @@ _this workflows and tools delivered by XBian are still under testing/development
 
 To create XBian Images you don't need to compile anything as they are all already precompiled by us and distributed via public APT repository.
 
-Tool we provide for Images creation will (as part of it's process) download what's needed automatically. Despite that please take the time and read also [Building XBian packages](https://github.com/xbianonpi/xbian/wiki/Building-XBian-packages).
+Tool we provide for Images creation will (as part of it's process) download what's needed automatically. Although no other knowledge/skills are needed for this particular process, please take the time and read also [Building XBian packages](https://github.com/xbianonpi/xbian/wiki/Building-XBian-packages).
 
 Only one repository is needed for that task. And that is https://github.com/xbianonpi/xbian. So clone it first:
 ```
