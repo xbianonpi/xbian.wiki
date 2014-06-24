@@ -91,7 +91,7 @@ wget http://xbian.brantje.com/pool/stable/main/x/xbian-package-repo/xbian-packag
 dpkg -i xbian-package-repo_1.0.0_armhf.deb
 rm xbian-package-repo_1.0.0_armhf.deb
 apt-get update
-apt-get install xbian-package-cec xbian-package-libtag xbian-package-shairplay libafpclient-dev xbian-package-firmware autoconf  automake  autopoint  autoconf  automake  autopoint  autotools-dev  cmake  curl
+apt-get install xbian-package-cec-6q xbian-package-libtag xbian-package-shairplay-6q libafpclient-dev firmware-imx libimx libfslvpuwrap autoconf  automake  autopoint  autoconf  automake  autopoint  autotools-dev  cmake  curl
 debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   libavahi-client-dev  libavahi-common-dev  libavcodec-dev  libavfilter-dev  libavformat-dev  libavutil-dev  libbluetooth-dev  libbluray-dev  libboost-dev  libboost-thread-dev  libbz2-dev  libcap-dev  libcdio-dev libgpg-error-dev
     libcurl4-gnutls-dev   libcwiid-dev  libdbus-1-dev  libenca-dev  libflac-dev  libfontconfig-dev  libfreetype6-dev  libfribidi-dev    libiso9660-dev  libjasper-dev  libjpeg-dev  libltdl-dev  liblzo2-dev
   libmad0-dev  liblockdev1-dev libmicrohttpd-dev  libmodplug-dev  libmpcdec-dev  libmpeg2-4-dev  libmysqlclient-dev  libnfs-dev  libogg-dev  libpcre3-dev  libplist-dev  libpng12-dev   libpng-dev  libpostproc-dev  libpulse-dev  librtmp-dev  libsamplerate-dev libafpclient-devv  libsmbclient-dev  libsqlite3-dev  libssh-dev  libssl-dev  libswscale-dev  libtiff-dev  libtinyxml-dev  libtool  libudev-dev  libusb-dev   libvorbis-dev  libxinerama-dev  libxml2-dev  libxmu-dev  libxrandr-dev  libxslt1-dev
