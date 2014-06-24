@@ -33,8 +33,9 @@ git clone https://github.com/xbianonpi/xbian; cd xbian
 cd xbian-prep-root; ./run.me --arch [platform]
 ```
 in case we have use for both, we can omit the the parameter and just ```./run.me``` will prepare both.
+(each build environment will take approx 700M-1G of space). 
 
-4. now that we have build system, we can clone specific package recipes and start the build. let's return back into xbianonpi/xbian repo root directory and clone XBian git repo of our interest (for instance XBMC). 
+4. now that we have build system, we can clone specific package recipes and start the build. let's return back into **xbianonpi/xbian** root directory and clone XBian repository of our interest (for instance XBMC). 
 ```
 cd ..; git clone https://github.com/xbianonpi/xbian-package-xbmc.git
 ```
@@ -44,7 +45,7 @@ cd ..; git clone https://github.com/xbianonpi/xbian-package-xbmc.git
 cd xbian-package-xbmc; ./run.me --arch rpi --action build
 ```
 
-6. ready package installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
+6. finished package installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
 ```
 dpkg -i ./build/rpi/xbian-package-xbmc.deb
 ```
