@@ -28,13 +28,13 @@ apt-get install git
 git clone https://github.com/xbianonpi/xbian 
 ```
 
-2a. just for the very first time, we need to install few packages and initialise local configuration.
+3. just for the very first time, we need to install few packages and initialise local configuration.
 ```
 cd xbian; ./run.me prepare
 ```
 **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-3. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
+4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
 ```
 cd ../xbian-prep-root; ./run.me --arch [platform]
 ```
@@ -42,17 +42,17 @@ in case we have use for both, we can omit the the parameter and just ```./run.me
 (each build environment will take approx 700M-1G of space).
 **this command needs to be run with root privileges.**
 
-4. now that we have build system ready, we can clone specific package recipes and start the build. let's return back into **xbianonpi/xbian** root directory and clone XBian repository of our interest (in this example XBMC). 
+5. now that we have build system ready, we can clone specific package recipes and start the build. let's return back into **xbianonpi/xbian** root directory and clone XBian repository of our interest (in this example XBMC). 
 ```
 cd ..; git clone https://github.com/xbianonpi/xbian-package-xbmc.git
 ```
 
-5. once finished, let's build the default (Gotham branch).
+6. once finished, let's build the default (Gotham branch).
 ```
 cd xbian-package-xbmc; $xbiangit --arch rpi --action build
 ```
 
-6. finished package, installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
+7. finished package, installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
 ```
 dpkg -i ./build/rpi/xbian-package-xbmc.deb
 ```
