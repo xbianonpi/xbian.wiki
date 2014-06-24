@@ -38,7 +38,7 @@ the behaviour of the scripts can be set in many ways through config files which 
 
 We can prepare Wheezy & Jessie environments with help of debootstrap tool available for Debian and Ubuntu systems. 
 ```
-apt-get install debootstrap qemu-user-static schroot kpartx parted btrfs-tools dosfstools u-boot-tools
+apt-get install debootstrap qemu-user-static schroot kpartx parted btrfs-tools dosfstools u-boot-tools coreutils
 ```
 
 then creating Wheezy env
