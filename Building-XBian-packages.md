@@ -73,8 +73,7 @@ debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   liba
   unzip  yasm  zip  zlib1g-dev libmp3lame-dev libfuse2 doxygen openjdk-7-jre-headless libsdl1.2-dev libsdl-image1.2-dev libltdl7 libavahi-compat-libdnssd1 libao4 locales
 ```
 
-commands will change only slightly for armhfjessie
-then creating Wheezy env
+commands will change only slightly for armhfjessie - creating jessie env
 ```
 debootstrap --no-check-gpg --arch armhf --foreign Jessie ./armhfjessie http://ftp.us.debian.org/debian
 ```
@@ -83,8 +82,9 @@ after packages are downloaded and command finishes, we have to finalise the inst
 cp /usr/bin/qemu-arm-static ./armhjessie
 chroot ./armhfjessie debootstrap/debootstrap --second-stage
 ```
+this goes to sources.list
 ```
-deb http://ftp.us.debian.org/debian wheezy main
+deb http://ftp.us.debian.org/debian jessie main
 ```
 ```
 wget http://xbian.brantje.com/pool/stable/main/x/xbian-package-repo/xbian-package-repo_1.0.0_armhf.deb
