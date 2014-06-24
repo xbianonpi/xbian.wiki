@@ -25,27 +25,33 @@ apt-get install git
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
 ```
-git clone https://github.com/xbianonpi/xbian; cd xbian
+git clone https://github.com/xbianonpi/xbian 
 ```
+    2A. just for the very first time, we need to install few packages and initialise local configuration.
+```
+cd xbian; ./run.me prepare
+```
+    **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-3. before we can start building any particular package/component, we need to prepare build environment. mostly compiler, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, the platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
+3. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
 ```
-cd xbian-prep-root; ./run.me --arch [platform]
+cd ../xbian-prep-root; ./run.me --arch [platform]
 ```
 in case we have use for both, we can omit the the parameter and just ```./run.me``` will prepare both.
-(each build environment will take approx 700M-1G of space). 
+(each build environment will take approx 700M-1G of space).
+**this command needs to be run with root privileges.**
 
-4. now that we have build system, we can clone specific package recipes and start the build. let's return back into **xbianonpi/xbian** root directory and clone XBian repository of our interest (for instance XBMC). 
+4. now that we have build system ready, we can clone specific package recipes and start the build. let's return back into **xbianonpi/xbian** root directory and clone XBian repository of our interest (in this example XBMC). 
 ```
 cd ..; git clone https://github.com/xbianonpi/xbian-package-xbmc.git
 ```
 
 5. once finished, let's build the default (Gotham branch).
 ```
-cd xbian-package-xbmc; ./run.me --arch rpi --action build
+cd xbian-package-xbmc; $xbiangit --arch rpi --action build
 ```
 
-6. finished package installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
+6. finished package, installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
 ```
 dpkg -i ./build/rpi/xbian-package-xbmc.deb
 ```
@@ -59,15 +65,9 @@ the behaviour of the scripts can be set in many ways through config files which 
        f) package is build and compressed into single .deb file 
 
 
-when building packages and ommiting --arch parameter, all preconfigured architectures and branches will be build. this varies from package to package, but in general minimum is "rpi" and "imx6". actual list of predefined configuration can be reviewed always under ./build directory (so in case of XBMC cloned into xbian-package-xbmc it would be
+when building packages and ommiting --arch parameter, all preconfigured architectures and branches will be build. this varies from package to package, but in general minimum is "rpi" and "imx6". to list available configurations, we can use -l or --list (we need to be inside cloned repository). in case we just cloned lirc, we have to do:
 ```
-ls -la xian-package-xbmc/build
-```
-
-build scripts are able to utilise all available CPUs in the system for parallel building. to allow that, export MAKEFLAGS='-jX' where X the degree of parallel processes allowed. usually this is set to match number of CPUs so general approach would be for instance putting following line into ~/.profile
-```
-export MAKEFLAGS="-j$(grep -c processor /proc/cpuinfo )"
-./run.me --arch rpi --action build
+cd xbian-package-lirc; $xbiangit --list
 ```
 
 mk & anaconda 
