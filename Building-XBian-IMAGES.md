@@ -21,6 +21,7 @@ then just proceed to the folder where your cloned **xbianonpi/xbian** is located
 ```
 $xbiangit --arch PLATFORM-TO-BUILD-FOR
 ```
+**this command needs to be run with root privileges**
 
 where PLATFORM-TO-BUILD-FOR is currently one of **rpi** and **imx6** .
 
