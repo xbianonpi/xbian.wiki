@@ -19,7 +19,7 @@ apt-get install debootstrap qemu-user-static kpartx parted btrfs-tools dosfstool
 
 then just proceed to the folder where your cloned **xbianonpi/xbian** is located, descent into it and start the process
 ```
-./run.me --arch PLATFORM-TO-BUILD-FOR
+$xbiangit --arch PLATFORM-TO-BUILD-FOR
 ```
 
 where PLATFORM-TO-BUILD-FOR is currently one of **rpi** and **imx6** .
