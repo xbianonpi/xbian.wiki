@@ -12,10 +12,11 @@ Only one repository is needed for that task. And that is https://github.com/xbia
 git clone https://github.com/xbianonpi/xbian
 ```
 
-The Image creation tool depends on few packages, let's install them:
+If we have not yet initialised local config, go into the cloned xbian repository and run:
 ```
-apt-get install debootstrap qemu-user-static kpartx parted btrfs-tools dosfstools u-boot-tools
+cd xbian; ./run.me prepare
 ```
+this step is no more needed if case we did it before (as part of **Building XBian packages HOWTI** **this command needs to be run with root privileges**
 
 then just proceed to the folder where your cloned **xbianonpi/xbian** is located, descent into it and start the process
 ```
