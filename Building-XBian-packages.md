@@ -27,6 +27,7 @@ apt-get install git
 ```
 git clone https://github.com/xbianonpi/xbian 
 ```
+
     2A. just for the very first time, we need to install few packages and initialise local configuration.
 ```
 cd xbian; ./run.me prepare
