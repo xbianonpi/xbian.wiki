@@ -91,16 +91,7 @@ wget http://xbian.brantje.com/pool/stable/main/x/xbian-package-repo/xbian-packag
 dpkg -i xbian-package-repo_1.0.0_armhf.deb
 rm xbian-package-repo_1.0.0_armhf.deb
 apt-get update
-apt-get install gettext xbian-package-cec-6q xbian-package-libtag xbian-package-shairplay-6q libafpclient-dev libimx libfslvpuwrap autoconf  automa
-ke  autopoint  autoconf  automake  autopoint  autotools-dev  cmake  curl debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   libava
-hi-client-dev  libavahi-common-dev  libbluetooth-dev  libbluray-dev  libboost-dev  libboost-thread-dev  libbz2-dev  libcap-dev  libcdio-dev libgpg-err
-or-dev libcurl4-gnutls-dev   libcwiid-dev  libdbus-1-dev  libenca-dev  libflac-dev  libfontconfig-dev  libfreetype6-dev  libfribidi-dev    libiso9660-
-dev  libjasper-dev  libjpeg-dev  libltdl-dev  liblzo2-dev libmad0-dev  liblockdev1-dev libmicrohttpd-dev  libmodplug-dev  libmpcdec-dev  libmpeg2-4-de
-v  libmysqlclient-dev  libogg-dev  libpcre3-dev  libplist-dev  libpng12-dev   libpng-dev  libpostproc-dev  libpulse-dev  librtmp-dev  libsamplerate-de
-v libafpclient-dev  libsmbclient-dev  libsqlite3-dev  libssh-dev  libssl-dev  libswscale-dev  libtiff-dev  libtinyxml-dev  libtool  libudev-dev  libus
-b-dev   libvorbis-dev  libxinerama-dev  libxml2-dev  libxmu-dev  libxrandr-dev  libxslt1-dev libxt-dev  libyajl-dev  lsb-release  nasm  python-dev  py
-thon-imaging  python-support  swig unzip  yasm  zip  zlib1g-dev libmp3lame-dev libfuse2 doxygen openjdk-7-jre-headless libsdl1.2-dev libsdl-image1.2-d
-ev libltdl7 libavahi-compat-libdnssd1 libao4 locales
+apt-get install gettext xbian-package-cec-6q xbian-package-libtag xbian-package-shairplay-6q libafpclient-dev libimx libfslvpuwrap autoconf  automake  autopoint  autoconf  automake  autopoint  autotools-dev  cmake  curl debhelper default-jre gawk gperf libao-dev libasound2-dev libass-dev   libavahi-client-dev  libavahi-common-dev  libbluetooth-dev  libbluray-dev  libboost-dev  libboost-thread-dev  libbz2-dev  libcap-dev  libcdio-dev libgpg-error-dev libcurl4-gnutls-dev   libcwiid-dev  libdbus-1-dev  libenca-dev  libflac-dev  libfontconfig-dev  libfreetype6-dev  libfribidi-dev    libiso9660-dev  libjasper-dev  libjpeg-dev  libltdl-dev  liblzo2-dev libmad0-dev  liblockdev1-dev libmicrohttpd-dev  libmodplug-dev  libmpcdec-dev  libmpeg2-4-dev  libmysqlclient-dev  libogg-dev  libpcre3-dev  libplist-dev  libpng12-dev   libpng-dev  libpostproc-dev  libpulse-dev  librtmp-dev  libsamplerate-dev libafpclient-dev  libsmbclient-dev  libsqlite3-dev  libssh-dev  libssl-dev  libswscale-dev  libtiff-dev  libtinyxml-dev  libtool  libudev-dev  libusb-dev   libvorbis-dev  libxinerama-dev  libxml2-dev  libxmu-dev  libxrandr-dev  libxslt1-dev libxt-dev  libyajl-dev  lsb-release  nasm  python-dev  python-imaging  python-support  swig unzip  yasm  zip  zlib1g-dev libmp3lame-dev libfuse2 doxygen openjdk-7-jre-headless libsdl1.2-dev libsdl-image1.2-dev libltdl7 libavahi-compat-libdnssd1 libao4 locales
 ```
 
 depending on what our interest is in regards to target system, we don't need to deploy both buildsystems. for RPI just armhfwheezy is enough. 
