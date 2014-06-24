@@ -28,11 +28,11 @@ apt-get install git
 git clone https://github.com/xbianonpi/xbian 
 ```
 
-    2A. just for the very first time, we need to install few packages and initialise local configuration.
+2a. just for the very first time, we need to install few packages and initialise local configuration.
 ```
 cd xbian; ./run.me prepare
 ```
-    **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
+**this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
 3. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
 ```
