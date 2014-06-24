@@ -16,7 +16,8 @@ If we have not yet initialised local config, go into the cloned xbian repository
 ```
 cd xbian; ./run.me prepare
 ```
-this step is no more needed if case we did it before (as part of **Building XBian packages HOWTI** **this command needs to be run with root privileges**
+this step is no more needed if case we did it before (as part of **Building XBian packages HOWTI** 
+**this command needs to be run with root privileges**
 
 then just proceed to the folder where your cloned **xbianonpi/xbian** is located, descent into it and start the process
 ```
