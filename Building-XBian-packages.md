@@ -36,7 +36,7 @@ cd xbian; ./run.me prepare
 
 4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**.
 ```
-cd ../xbian-prep-root; $xbiangit --arch [platform] --action build
+cd xbian-prep-root; $xbiangit --arch [platform] --action build
 ```
 in case we have use for both, we can omit the the parameter and just ```$xbiangit --action build``` will prepare both.
 (each build environment will take approx 700M-1G of space).
