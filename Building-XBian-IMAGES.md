@@ -21,7 +21,7 @@ this step is no more needed if case we did it before (as part of **Building XBia
 
 then just proceed to the folder where your cloned **xbianonpi/xbian** is located, descent into it and start the process
 ```
-$xbiangit --arch PLATFORM-TO-BUILD-FOR
+cd xbian-build-img; $xbiangit --arch PLATFORM-TO-BUILD-FOR
 ```
 **this command needs to be run with root privileges**
 
