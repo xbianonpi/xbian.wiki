@@ -23,7 +23,10 @@ then just proceed to the folder where your cloned **xbianonpi/xbian** is located
 ```
 cd xbian-build-img; $xbiangit --arch PLATFORM-TO-BUILD-FOR
 ```
-**this command needs to be run with root privileges. currently available PLATFORM configurations can be listed as "$xbiangit -l"**
+**this command needs to be run with root privileges. currently available PLATFORM configurations can be listed with**
+```
+cd xbian-build-img; $xbiangit -l
+```
 
 where PLATFORM-TO-BUILD-FOR is currently one of **rpi** and **imx6** .
 
