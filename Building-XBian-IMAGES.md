@@ -27,7 +27,7 @@ where PLATFORM-TO-BUILD-FOR is at the time of this writing one of **rpi** and **
 **this command needs to be run with root privileges** 
 
 
-**always actual available PLATFORM configurations can be listed with**
+as for standard packages, always actual available list of target configurations is available with
 ```
 cd xbian-build-img; $xbiangit -l
 ```
