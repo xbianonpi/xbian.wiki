@@ -1,5 +1,7 @@
 _this workflows and tools delivered by XBian are still under testing/development. structures, commands, requirement may change anytime without prior notice. if inconsistence is found or bug within scripts it has to be reported as for any other XBian component at [git's issue tracker](https://github.com/xbianonpi/xbian/issues). at this very moment not all XBian repositories have been converted to the new structure. as the toolchain matures, we are adding more repositories_
 
+**if you hit into any troubles be sure you are running latest code / configs from git. that means enter your xbian dir and issue "git pull". of course do that for each repo/pkgconfig you have cloned under xbian directory. as this is still at early stages of development, although already doing what it should, scripts and also configurations are changing as we are adding new packages. if even then build/command is failing, don't hesitate and report bug at issues**
+
 XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution:
 * [Raspbian](http://www.raspbian.org) (_stable_ version, named Wheezy), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi](http://www.raspberrypi.org);
 * Debian (_testing_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com).
