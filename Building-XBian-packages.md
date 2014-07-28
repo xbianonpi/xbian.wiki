@@ -20,14 +20,14 @@ All packages follow the same structure and all can be processed automatically by
 If you want to participate in the development of XBian (we'd be more than happy!) or just want to build a package for your own private use, that's _so_ easy:
 
 1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
-  Only initial requirement is a connection to the Internet, git client tools installed. On Debian/Ubuntu and other deb-like distributions, git tools should be installable via:
+  Only initial requirement is a connection to the Internet, git client tools installed and other dependencies such as lzop. On Debian/Ubuntu and other deb-like distributions, these tools should be installable via:
 ```
-apt-get install git
+apt-get install git lzop
 ```
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
 ```
-git clone https://github.com/xbianonpi/xbian 
+git clone --depth 5 https://github.com/xbianonpi/xbian 
 ```
 
 3. just for the very first time, we need to install few packages and initialise local configuration.
