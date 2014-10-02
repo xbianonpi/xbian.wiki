@@ -22,7 +22,7 @@ If you want to participate in the development of XBian (we'd be more than happy!
 1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
   Only initial requirement is a connection to the Internet, git client tools installed and other dependencies such as lzop. On Debian/Ubuntu and other deb-like distributions, these tools should be installable via:
 ```
-apt-get install schroot debootstrap git lzop qemu-user-static autoconf autopoint libtool default-jre swig
+apt-get install schroot debootstrap git lzop qemu-user-static autoconf autopoint libtool default-jre swig pkg-config
 ```
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
