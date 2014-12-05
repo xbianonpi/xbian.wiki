@@ -4,12 +4,13 @@ Until updated /etc/apt/sources.list.d/xbian.list file is installed automatically
 
 To successfully point apt-get to the updated xbian-package-repo deb, remove existing content of /etc/apt/sources.list.d/xbian.list and add just this single line:
 
-_deb deb mirror://xbian.serveftp.net/mirror.txt stable main_
+**deb deb mirror://xbian.serveftp.net/mirror.txt stable main**
 
 Then proceed by running commands:
 
-_apt-get update_
-_apt-get install xbian-package-repo=1.0.4_
+**apt-get update**
+
+**apt-get install xbian-package-repo=1.0.4**
 
 After apt-get finishes, repository sources file should be corrected, actual and allow you to access all the latest updates.
 
