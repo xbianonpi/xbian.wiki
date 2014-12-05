@@ -9,7 +9,6 @@ To successfully point apt-get to the updated xbian-package-repo deb, remove exis
 Then proceed by running commands:
 
 **apt-get update**
-
 **apt-get install xbian-package-repo=1.0.4**
 
 After apt-get finishes, repository sources file should be corrected, actual and allow you to access all the latest updates.
