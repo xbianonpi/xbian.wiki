@@ -3,14 +3,14 @@ _this workflows and tools delivered by XBian are still under testing/development
 **if you hit into any troubles be sure you are running latest code / configs from git. that means enter your xbian dir and issue "git pull". of course do that for each repo/pkgconfig you have cloned under xbian directory. as this is still at early stages of development, although already doing what it should, scripts and also configurations are changing as we are adding new packages. if even then build/command is failing, don't hesitate and report bug at issues**
 
 XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution:
-* [Raspbian](http://www.raspbian.org) (_stable_ version, named Wheezy), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi](http://www.raspberrypi.org);
-* Debian (_testing_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com).
+* [Raspbian](http://www.raspbian.org) (_oldstable_ version, named Wheezy (obsolete) and _stable_ version, named Jessie), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi Model 1](http://www.raspberrypi.org);
+* Debian (_stable_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2](http://www.raspberrypi.org).
 
 All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even the HummingBoard.
 
 Until decided otherwise, as you may have noticed the 2 platforms use different Debian versions.
 
-Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi and ARMv7 (i.MX6) for CuBox-i, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
+Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi Model 1 and ARMv7 for CuBox-i (i.MX6) and Raspberry Pi Model 2, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
 
 ### Repositories
 All of XBian's packages have their own repository. Each repository contains all the necessary build configuration, patches and scripts to allow easy building and deployment.
@@ -36,9 +36,9 @@ cd xbian; ./run.me prepare
 ```
 **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry development, then platform will be **armhfwheezy** , if Cubox-i is desired, then **armhfjessie**. 
+4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 is desired, then **armhfjessie**. 
 
-_this applies generally for all XBian repositories but xbian-package-kernel. that is only package which is not dependent on buildroot and needs only arm-gnueabi compiler installed._
+_this applies generally for all XBian repositories but xbian-package-kernel. that is only package which is not dependent on buildroot and needs only arm-gnueabi cross-compiler installed._
 ```
 cd ../xbian-prep-root; $xbiangit --arch [platform] --action build
 ```
@@ -51,14 +51,14 @@ in case we have use for both, we can omit the the parameter and just ```$xbiangi
 cd ..; git clone https://github.com/xbianonpi/xbian-package-xbmc.git
 ```
 
-6. once finished, let's build the default (Gotham branch).
+6. once finished, let's build the default (Isengard branch).
 ```
-cd xbian-package-xbmc; $xbiangit --arch rpi --action build
+cd xbian-package-xbmc; $xbiangit --arch rpi-isengard --action build
 ```
 
-7. finished package, installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi", all will look like this.
+7. finished package, installable locally with dpkg is always moved into ./build/$arch directory. if we compiled for "rpi-isengard", all will look like this.
 ```
-dpkg -i ./build/rpi/xbian-package-xbmc.deb
+dpkg -i ./build/rpi-isengard/xbian-package-xbmc.deb
 ```
 
 the behaviour of the scripts can be set in many ways through config files which are part of build package (nit the scripts), but by default they come preconfigured for following actions:
@@ -75,5 +75,4 @@ when building packages and ommiting --arch parameter, all preconfigured architec
 cd xbian-package-lirc; $xbiangit --list
 ```
 
-mk & anaconda 
-2014
+mk & anaconda 2014, updated by mkreisl 2015
