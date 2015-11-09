@@ -36,9 +36,12 @@ cd xbian; ./run.me prepare
 ```
 **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 is desired, then **armhfjessie**. 
+4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 is desired, then **armhfjessie** or **amd64jessie** [1]. 
 
 _this applies generally for all XBian repositories but xbian-package-kernel. that is only package which is not dependent on buildroot and needs only arm-gnueabi cross-compiler installed._
+
+[1]
+_amd64jessie uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2](http://www.raspberrypi.org))_
 ```
 cd ../xbian-prep-root; $xbiangit --arch [platform] --action build
 ```
