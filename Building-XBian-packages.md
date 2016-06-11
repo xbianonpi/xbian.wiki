@@ -4,13 +4,13 @@ _this workflows and tools delivered by XBian are still under testing/development
 
 XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution:
 * [Raspbian](http://www.raspbian.org) (_oldstable_ version, named Wheezy (obsolete) and _stable_ version, named Jessie), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi Model 1](http://www.raspberrypi.org);
-* Debian (_stable_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2](http://www.raspberrypi.org).
+* Debian (_stable_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org).
 
 All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even the HummingBoard.
 
 Until decided otherwise, as you may have noticed the 2 platforms use different Debian versions.
 
-Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi Model 1 and ARMv7 for CuBox-i (i.MX6) and Raspberry Pi Model 2, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
+Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi Model 1 and ARMv7 for CuBox-i (i.MX6) and Raspberry Pi Model 2 and 3, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
 
 ### Repositories
 All of XBian's packages have their own repository. Each repository contains all the necessary build configuration, patches and scripts to allow easy building and deployment.
@@ -22,7 +22,7 @@ If you want to participate in the development of XBian (we'd be more than happy!
 1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
   Only initial requirement is a connection to the Internet, git client tools installed and other dependencies such as lzop. On Debian/Ubuntu and other deb-like distributions, these tools should be installable via:
 ```
-apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool
+apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool build-essential autopoint swig pkg-config sudo
 ```
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
@@ -36,12 +36,12 @@ cd xbian; ./run.me prepare
 ```
 **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 is desired, then **armhfjessie** or **amd64jessie** [1]. 
+4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 and 3 is desired, then **armhfjessie** or **amd64jessie** [1]. 
 
 _this applies generally for all XBian repositories but xbian-package-kernel. that is only package which is not dependent on buildroot and needs only arm-gnueabi cross-compiler installed._
 
 [1]
-_amd64jessie uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2](http://www.raspberrypi.org))_
+_amd64jessie uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org))_
 ```
 cd ../xbian-prep-root; $xbiangit --arch [platform] --action build
 ```
@@ -78,4 +78,4 @@ when building packages and ommiting --arch parameter, all preconfigured architec
 cd xbian-package-lirc; $xbiangit --list
 ```
 
-mk & anaconda 2014, updated by mkreisl 2015
+mk & anaconda 2014, updated by mkreisl 2016
