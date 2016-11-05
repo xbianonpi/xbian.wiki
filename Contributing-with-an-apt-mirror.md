@@ -33,11 +33,14 @@ cron is installed by default on most systems, so we'll not cover it here.
 
 ### apt-mirror
 
-The apt-mirror configuration file is available at /etc/apt/mirror.list , and do only need to contain the following 3 lines
+The apt-mirror configuration file is available at /etc/apt/mirror.list , and do only need to contain the following lines
 
     set nthreads     20
     set _tilde 0
-    deb-armhf http://apt.xbian.org wheezy main
+    deb http://apt.xbian.org stable  main imx6-jessie rpi-jessie rpi2-jessie
+    deb http://apt.xbian.org staging main imx6-jessie rpi-jessie rpi2-jessie
+    deb http://apt.xbian.org devel   main imx6-jessie rpi-jessie rpi2-jessie
+    clean http://apt.xbian.org
 
 You can test your configuration by running
 
