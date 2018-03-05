@@ -3,8 +3,8 @@ _this workflows and tools delivered by XBian are still under testing/development
 **if you hit into any troubles be sure you are running latest code / configs from git. that means enter your xbian dir and issue "git pull". of course do that for each repo/pkgconfig you have cloned under xbian directory. as this is still at early stages of development, although already doing what it should, scripts and also configurations are changing as we are adding new packages. if even then build/command is failing, don't hesitate and report bug at issues**
 
 XBian actually only contains a small set of applications and tools presented to the user under the form of [`deb`](https://en.wikipedia.org/wiki/Deb_(file_format)) packages, installable on top of a [Debian](https://en.wikipedia.org/wiki/Debian)-based GNU/Linux distribution:
-* [Raspbian](http://www.raspbian.org) (_oldstable_ version, named Wheezy (obsolete) and _stable_ version, named Jessie), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi Model 1](http://www.raspberrypi.org);
-* Debian (_stable_ version, named Jessie) for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org).
+* [Raspbian](http://www.raspbian.org) (_oldstable_ version, named Jessie (obsolete) and _stable_ version, named Stretch), the leading Debian-based GNU/Linux distribution optimized for the [Raspberry Pi Model 1](http://www.raspberrypi.org);
+* Debian (_oldstable_ version, named Jessie (obsolete) and _stable_ version, named Stretch) for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org).
 
 All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even the HummingBoard.
 
@@ -43,7 +43,7 @@ _this applies generally for all XBian repositories but xbian-package-kernel. tha
 [1]
 _amd64stretch uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org))_
 ```
-cd ../xbian-prep-root; sudo -E $xbiangit --arch [platform] --action build
+cd $XBIANROOT/xbian-prep-root; sudo -E $xbiangit --arch [platform] --action build
 ```
 in case we have use for both, we can omit the the parameter and just ```$xbiangit --action build``` will prepare both.
 (each build environment will take approx 700M-1G of space).
@@ -78,4 +78,4 @@ when building packages and ommiting --arch parameter, all preconfigured architec
 cd xbian-package-lirc; $xbiangit --list
 ```
 
-mk & anaconda 2014, updated by mkreisl 2016
+mk & anaconda 2014, updated by mkreisl 2016-2018
