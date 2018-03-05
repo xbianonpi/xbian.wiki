@@ -22,7 +22,7 @@ If you want to participate in the development of XBian (we'd be more than happy!
 1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
   Only initial requirement is a connection to the Internet, git client tools installed and other dependencies such as lzop. On Debian/Ubuntu and other deb-like distributions, these tools should be installable via:
 ```
-apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool build-essential autopoint swig pkg-config sudo
+sudo apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool build-essential autopoint swig pkg-config sudo
 ```
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
@@ -32,18 +32,18 @@ git clone --depth 5 https://github.com/xbianonpi/xbian
 
 3. just for the very first time, we need to install few packages and initialise local configuration.
 ```
-cd xbian; ./run.me prepare
+cd xbian; sudo -E ./run.me prepare
 ```
 **this command needs to be run with root privileges.** most likely we were asked to re-login - so do logout and login back.
 
-4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfjessiev6**, if Cubox-i or Raspberry Model 2 and 3 is desired, then **armhfjessie** or **amd64jessie** [1]. 
+4. before we can start building any particular package/component, we need to prepare build environment. mostly compilers, development libraries. this will be created automatically, we just need to specify what targets we wan't to build later - if we are interested in Raspberry Model 1 development, then platform will be **armhfstretchv6**, if Cubox-i or Raspberry Model 2 and 3 is desired, then **armhfstretch** or **amd64stretch** [1]. 
 
 _this applies generally for all XBian repositories but xbian-package-kernel. that is only package which is not dependent on buildroot and needs only arm-gnueabi cross-compiler installed._
 
 [1]
-_amd64jessie uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org))_
+_amd64stretch uses cross-compiling for building and is in comparism to the prior build method extremely faster, but only usable for [SolidRun's CuBox-i](http://cubox-i.com) and [Raspberry Pi Model 2 and 3](http://www.raspberrypi.org))_
 ```
-cd ../xbian-prep-root; $xbiangit --arch [platform] --action build
+cd ../xbian-prep-root; sudo -E $xbiangit --arch [platform] --action build
 ```
 in case we have use for both, we can omit the the parameter and just ```$xbiangit --action build``` will prepare both.
 (each build environment will take approx 700M-1G of space).
