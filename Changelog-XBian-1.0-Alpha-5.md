@@ -66,4 +66,4 @@ Fixed the black screen on XBMC shutdown, moved (initial) boot script to the init
 
 ##Special thanks to
 ==================================
-deanmv, sraue, flangefrog, ganchito55, namith, mcaptur, s2108312, Kimkos, Nemesis8899
+deanmv, sraue, flangefrog, ganchito55, namith, mcaptur, Kimkos, Nemesis8899
