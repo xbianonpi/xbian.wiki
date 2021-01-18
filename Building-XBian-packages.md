@@ -10,7 +10,7 @@ All of the CuBox-i devices are supported: Solo, Dual Lite, Dual, Quad and even t
 
 Until decided otherwise, as you may have noticed the 2 platforms use different Debian versions.
 
-Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi Model 1 and ARMv7 for CuBox-i (i.MX6) and Raspberry Pi Model 2 and 3, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
+Fortunately both [ARM architectures](https://en.wikipedia.org/wiki/ARM_architecture#32-bit_architecture), ARMv6 for the Raspberry Pi Model 1 and ARMv7 for CuBox-i (i.MX6) and Raspberry Pi Model 2, 3 and 4, are binary-compatible, so there's no need to compile each binary twice. It's only needed in case the target systems use different [libraries](https://en.wikipedia.org/wiki/Library_(computing)) so the binary would be linked wrong or there is benefit using special instruction set (neon) or other cpu optimizations which are breaking this arm compatibility (it is the case of XBMC for instance).
 
 ### Repositories
 All of XBian's packages have their own repository. Each repository contains all the necessary build configuration, patches and scripts to allow easy building and deployment.
@@ -22,7 +22,7 @@ If you want to participate in the development of XBian (we'd be more than happy!
 1. you need a build system: any GNU/Linux is fine. CPU architecture is not relevant: x86_64, Sparc or even ARM).
   Only initial requirement is a connection to the Internet, git client tools installed and other dependencies such as lzop. On Debian/Ubuntu and other deb-like distributions, these tools should be installable via:
 ```
-sudo apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool build-essential autopoint swig pkg-config sudo
+sudo apt-get install schroot debootstrap git lzop qemu-user-static autoconf libtool build-essential autopoint swig pkg-config sudo fakeroot
 ```
 
 2. once installed, let's clone xbianonpi/xbian repository. it contains XBian scripts to deploy build environment, build single XBian components or even create ready to use XBian Images. Let's do
@@ -78,4 +78,4 @@ when building packages and ommiting --arch parameter, all preconfigured architec
 cd xbian-package-lirc; $xbiangit --list
 ```
 
-mk & anaconda 2014, updated by mkreisl 2016-2018
+mk & anaconda 2014, updated by mkreisl 2016-2021
